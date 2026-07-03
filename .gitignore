@@ -1,0 +1,9 @@
+# Ignore editor specific config folders/files
+/.vscode
+
+# Ignore generated documentation/site output
+/docs/api
+/_site
+
+# Ignore macOS filesystem cruft
+.DS_Store
