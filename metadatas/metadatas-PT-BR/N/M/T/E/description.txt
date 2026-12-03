@@ -1,0 +1,9 @@
+Tetris com Mickey e amigos, peças mágicas e duelos para dois jogadores.
+
+Gênero: Quebra-cabeça
+Desenvolvimento: Capcom
+Publicação: Activision
+Lançamento: 1999-01-14 (EUA)
+Classificação ESRB (EUA): E
+Site: https://www.activision.com
+Código da ROM: NMTE

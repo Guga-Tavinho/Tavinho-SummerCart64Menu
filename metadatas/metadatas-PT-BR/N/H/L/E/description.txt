@@ -1,0 +1,8 @@
+Hóquei no gelo da NHL com times e jogadores de 1997-98 e partidas para até quatro.
+
+Gênero: Esporte
+Desenvolvimento: Sculptured Software
+Publicação: Acclaim
+Lançamento: 1998-02-26 (EUA)
+Classificação ESRB (EUA): KA
+Código da ROM: NHLE

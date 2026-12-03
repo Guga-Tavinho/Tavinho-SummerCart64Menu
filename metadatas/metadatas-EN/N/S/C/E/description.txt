@@ -1,0 +1,7 @@
+Starshot, a space circus juggler, travels across planets to save his circus.
+
+Genre: Platformer
+Company: Infogrames
+Release: 1999-06-30 (USA)
+ESRB rating (USA): E
+ROM code: NSCE

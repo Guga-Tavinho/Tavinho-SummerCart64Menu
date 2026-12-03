@@ -1,0 +1,8 @@
+NFL football with franchise mode, a play editor and up to four players.
+
+Genre: Sports
+Company: EA Sports
+Release: 1999 (Europe)
+ESRB rating (USA): E
+Website: https://www.ea.com
+ROM code: N9MP

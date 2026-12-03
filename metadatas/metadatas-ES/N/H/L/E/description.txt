@@ -1,0 +1,8 @@
+Hockey sobre hielo de la NHL con equipos y jugadores de 1997-98 y partidos para hasta cuatro.
+
+Género: Deportes
+Desarrollo: Sculptured Software
+Distribución: Acclaim
+Lanzamiento: 1998-02-26 (EE. UU.)
+Clasificación ESRB (EE. UU.): KA
+Código de la ROM: NHLE

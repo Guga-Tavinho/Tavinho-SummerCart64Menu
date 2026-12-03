@@ -1,0 +1,9 @@
+Skateboarding with career mode, a park editor and skater creation.
+
+Genre: Sports
+Developer: Edge of Reality
+Publisher: Activision
+Release: 2001-08-21 (USA)
+ESRB rating (USA): E
+Website: https://www.activision.com
+ROM code: NTQE

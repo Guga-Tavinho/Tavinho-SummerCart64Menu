@@ -1,0 +1,9 @@
+Basquete com os times da NBA de 1999-2000 e lendas do passado.
+
+Gênero: Esporte
+Desenvolvimento: NuFX
+Publicação: EA Sports
+Lançamento: 1999-12 (Europa)
+Classificação ESRB (EUA): E
+Site: https://www.ea.com
+Código da ROM: NNLP

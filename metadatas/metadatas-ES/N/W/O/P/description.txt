@@ -1,0 +1,8 @@
+Carreras de turismos en circuitos reales, con carrera y equipos.
+
+Género: Carreras
+Desarrollo: Boss Game Studios
+Distribución: Midway
+Lanzamiento: 1999-11 (Europa)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NWOP

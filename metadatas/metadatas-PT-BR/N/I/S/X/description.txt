@@ -1,0 +1,8 @@
+Futebol com seleções do mundo todo, comentários e partidas para até quatro jogadores.
+
+Gênero: Esporte
+Empresa: Konami
+Lançamento: 2000-09 (Europa)
+Classificação ESRB (EUA): E
+Site: https://www.konami.com
+Código da ROM: NISX

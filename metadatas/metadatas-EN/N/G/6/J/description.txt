@@ -1,0 +1,8 @@
+Goemon and friends in 2D platform action, with giant robot duels.
+
+Genre: Platformer
+Company: Konami
+Release: 1998-12 (Japan)
+ESRB rating (USA): E
+Website: https://www.konami.com
+ROM code: NG6J

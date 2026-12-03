@@ -1,0 +1,8 @@
+Basquete da NBA em 3D com partidas de cinco contra cinco e modo arcade.
+
+Gênero: Esporte
+Desenvolvimento: Iguana West
+Publicação: Acclaim
+Lançamento: 1998-12 (Europa)
+Classificação ESRB (EUA): E
+Código da ROM: NB9P

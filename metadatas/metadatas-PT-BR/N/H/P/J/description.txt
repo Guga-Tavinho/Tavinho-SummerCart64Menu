@@ -1,0 +1,6 @@
+Simulador de pachinko com máquinas reais japonesas da marca Heiwa.
+
+Gênero: Cassino
+Empresa: Amtex
+Lançamento: 1997-11 (Japão)
+Código da ROM: NHPJ

@@ -1,0 +1,7 @@
+Head-to-head puzzle game: match colored spheres to attack your rival.
+
+Genre: Puzzle
+Company: Konami
+Release: 1998-03 (Japan)
+Website: https://www.konami.com
+ROM code: NPZJ

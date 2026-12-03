@@ -1,0 +1,6 @@
+Collection of card games with an Alice in Wonderland theme.
+
+Genre: Casino
+Company: Bottom Up
+Release: 1998-08 (Japan)
+ROM code: NTCJ

@@ -1,0 +1,8 @@
+Futebol americano da NFL com times de 2000, temporada completa e até quatro jogadores.
+
+Gênero: Esporte
+Desenvolvimento: High Voltage Software
+Publicação: Acclaim
+Lançamento: 2000-08-23 (EUA)
+Classificação ESRB (EUA): E
+Código da ROM: NQCE

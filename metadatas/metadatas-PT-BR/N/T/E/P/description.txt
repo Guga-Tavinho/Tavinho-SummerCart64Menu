@@ -1,0 +1,9 @@
+Snowboard com manobras e descidas em montanhas, com física realista.
+
+Gênero: Esporte
+Desenvolvimento: Nintendo EAD
+Publicação: Nintendo
+Lançamento: 1998-10 (Europa)
+Classificação ESRB (EUA): E
+Site: https://www.nintendo.com
+Código da ROM: NTEP

@@ -1,0 +1,9 @@
+Rocket, a robot on wheels, recovers the pieces of a theme park using realistic physics.
+
+Genre: Platformer
+Developer: Sucker Punch Productions
+Publisher: Ubisoft
+Release: 1999-12 (Europe)
+ESRB rating (USA): E
+Website: https://www.ubisoft.com
+ROM code: NSUP

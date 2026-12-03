@@ -1,0 +1,7 @@
+Mahjong com adversários que viajam pelo Japão em partidas clássicas.
+
+Gênero: Tabuleiro e cartas
+Empresa: Imagineer
+Lançamento: 1997-08 (Japão)
+Site: https://www.imagineer.co.jp
+Código da ROM: NMHJ

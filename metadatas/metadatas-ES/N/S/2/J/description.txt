@@ -1,0 +1,7 @@
+Planifica y gestiona una ciudad: zonas, calles, energía, impuestos y desastres.
+
+Género: Simulación
+Empresa: Imagineer
+Lanzamiento: 1998-01 (Japón)
+Sitio web: https://www.imagineer.co.jp
+Código de la ROM: NS2J

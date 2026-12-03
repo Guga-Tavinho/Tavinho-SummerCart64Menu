@@ -1,0 +1,8 @@
+Hoverboard: manobras e corridas sobre uma prancha flutuante em pistas cheias de rampas.
+
+Gênero: Esporte
+Desenvolvimento: Human Entertainment
+Publicação: Gaga
+Lançamento: 1998-11 (Europa)
+Classificação ESRB (EUA): E
+Código da ROM: NABP

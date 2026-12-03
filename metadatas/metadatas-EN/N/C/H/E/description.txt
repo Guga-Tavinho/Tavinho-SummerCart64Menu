@@ -1,0 +1,8 @@
+Helicopter combat: complete missions, destroy targets and buy stronger weapons.
+
+Genre: Shooter
+Developer: Seta
+Publisher: Midway
+Release: 1998-06-17 (USA)
+ESRB rating (USA): T
+ROM code: NCHE

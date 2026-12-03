@@ -1,0 +1,9 @@
+Bomberman in 3D worlds: use bombs to solve puzzles and beat bosses, or battle with up to four.
+
+Genre: Action
+Developer: Hudson Soft
+Publisher: Nintendo
+Release: 1997-11 (Europe)
+ESRB rating (USA): E
+Website: https://www.nintendo.com
+ROM code: NBMP

@@ -1,0 +1,8 @@
+Arcade two-on-two NBA basketball with slam dunks and player creation.
+
+Genre: Sports
+Developer: Funcom
+Publisher: Midway
+Release: 1997-01-17 (USA)
+ESRB rating (USA): KA
+ROM code: NXGE

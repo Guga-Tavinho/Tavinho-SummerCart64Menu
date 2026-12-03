@@ -1,0 +1,7 @@
+Xadrez em 3D com vários níveis de dificuldade e aulas para iniciantes.
+
+Gênero: Tabuleiro e cartas
+Empresa: Titus
+Lançamento: 1998-07 (Europa)
+Classificação ESRB (EUA): E
+Código da ROM: NVCP

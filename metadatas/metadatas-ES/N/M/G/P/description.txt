@@ -1,0 +1,8 @@
+Fórmula 1 con simulación detallada, reglajes del coche y circuitos de todo el mundo.
+
+Género: Carreras
+Empresa: Ubisoft
+Lanzamiento: 1999-07 (Europa)
+Clasificación ESRB (EE. UU.): E
+Sitio web: https://www.ubisoft.com
+Código de la ROM: NMGP

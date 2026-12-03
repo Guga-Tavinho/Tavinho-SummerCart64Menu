@@ -1,0 +1,8 @@
+Baloncesto de la NBA con movimientos fluidos, temporada y partidos para hasta cuatro jugadores.
+
+Género: Deportes
+Empresa: Konami
+Lanzamiento: 1998-02-10 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Sitio web: https://www.konami.com
+Código de la ROM: NBAE

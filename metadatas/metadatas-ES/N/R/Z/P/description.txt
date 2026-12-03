@@ -1,0 +1,9 @@
+Carreras arcade de Ridge Racer con derrapes, circuitos clásicos y hasta cuatro jugadores.
+
+Género: Carreras
+Desarrollo: Nintendo Software Technology
+Distribución: Nintendo
+Lanzamiento: 2000-07 (Europa)
+Clasificación ESRB (EE. UU.): E
+Sitio web: https://www.nintendo.com
+Código de la ROM: NRZP

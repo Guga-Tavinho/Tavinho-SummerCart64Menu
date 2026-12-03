@@ -1,0 +1,7 @@
+Japanese baseball with big-headed players and 2000 season teams.
+
+Genre: Sports
+Company: Konami
+Release: 2000-04 (Japan)
+Website: https://www.konami.com
+ROM code: NPAJ

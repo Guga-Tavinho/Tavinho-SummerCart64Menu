@@ -1,0 +1,9 @@
+Supercross with official riders and tracks, seasons and a track editor.
+
+Genre: Racing
+Developer: MBL Research
+Publisher: EA Sports
+Release: 1999-10-31 (USA)
+ESRB rating (USA): E
+Website: https://www.ea.com
+ROM code: NSXE

@@ -1,0 +1,8 @@
+Baloncesto arcade de la NBA, dos contra dos, con mates y presentación de la NBC.
+
+Género: Deportes
+Desarrollo: Eurocom
+Distribución: Midway
+Lanzamiento: 1999-10-31 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NSOE

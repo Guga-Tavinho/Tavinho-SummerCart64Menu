@@ -1,0 +1,9 @@
+Puzle: coloca bombas y bloques para volar los objetivos y conquistar territorios.
+
+Género: Puzle
+Desarrollo: Realtime Associates
+Distribución: Kemco
+Lanzamiento: 1999-06 (Europa)
+Clasificación ESRB (EE. UU.): E
+Sitio web: https://www.kemco.jp
+Código de la ROM: NCBP

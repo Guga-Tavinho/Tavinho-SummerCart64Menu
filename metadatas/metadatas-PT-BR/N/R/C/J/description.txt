@@ -1,0 +1,9 @@
+Corridas arcade com carros que você compra e melhora, clima variável e até quatro jogadores.
+
+Gênero: Corrida
+Desenvolvimento: Snowblind Studios
+Publicação: Kemco
+Lançamento: 1999-03 (Japão)
+Classificação ESRB (EUA): E
+Site: https://www.kemco.jp
+Código da ROM: NRCJ

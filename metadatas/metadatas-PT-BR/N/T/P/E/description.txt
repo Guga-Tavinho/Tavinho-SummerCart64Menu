@@ -1,0 +1,9 @@
+Tetris numa esfera 3D: encaixe peças para cavar até o centro e libertar os robôs.
+
+Gênero: Quebra-cabeça
+Desenvolvimento: H2O Interactive
+Publicação: Nintendo
+Lançamento: 1997-08-11 (EUA)
+Classificação ESRB (EUA): KA
+Site: https://www.nintendo.com
+Código da ROM: NTPE

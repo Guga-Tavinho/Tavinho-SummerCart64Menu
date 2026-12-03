@@ -1,0 +1,8 @@
+Elmo teaches numbers and counting in simple stages for young children.
+
+Genre: Educational
+Developer: Realtime Associates
+Publisher: NewKidCo
+Release: 1999-11-30 (USA)
+ESRB rating (USA): EC
+ROM code: NENE

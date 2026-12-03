@@ -1,0 +1,9 @@
+Golfe com Mario e amigos em campos coloridos, minigolfe e vários modos.
+
+Gênero: Esporte
+Desenvolvimento: Camelot Software Planning
+Publicação: Nintendo
+Lançamento: 1999-07-26 (EUA)
+Classificação ESRB (EUA): E
+Site: https://www.nintendo.com
+Código da ROM: NMFE

@@ -1,0 +1,6 @@
+Mahjong profissional japonês com regras completas e adversários fortes.
+
+Gênero: Tabuleiro e cartas
+Empresa: Athena
+Lançamento: 1997-11 (Japão)
+Código da ROM: NKMJ

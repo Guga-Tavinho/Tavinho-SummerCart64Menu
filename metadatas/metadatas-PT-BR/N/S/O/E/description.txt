@@ -1,0 +1,8 @@
+Basquete arcade da NBA, dois contra dois, com enterradas e transmissão da NBC.
+
+Gênero: Esporte
+Desenvolvimento: Eurocom
+Publicação: Midway
+Lançamento: 1999-10-31 (EUA)
+Classificação ESRB (EUA): E
+Código da ROM: NSOE

@@ -1,0 +1,7 @@
+RPG where you capture and train monsters to fight at your side.
+
+Genre: RPG
+Company: Imagineer
+Release: 1999-06 (Japan)
+Website: https://www.imagineer.co.jp
+ROM code: NMZJ

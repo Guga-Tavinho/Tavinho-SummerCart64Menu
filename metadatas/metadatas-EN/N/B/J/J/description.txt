@@ -1,0 +1,7 @@
+Board game of life: earn money and build resorts to become the top tycoon.
+
+Genre: Board and card
+Company: Taito
+Release: 1998-12 (Japan)
+Website: https://www.taito.co.jp
+ROM code: NBJJ

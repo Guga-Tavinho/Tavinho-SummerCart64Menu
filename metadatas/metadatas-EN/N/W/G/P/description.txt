@@ -1,0 +1,8 @@
+Arcade ice hockey with Wayne Gretzky, three-on-three and plenty of speed.
+
+Genre: Sports
+Developer: Atari Games
+Publisher: Midway
+Release: 1997-03 (Europe)
+ESRB rating (USA): KA
+ROM code: NWGP

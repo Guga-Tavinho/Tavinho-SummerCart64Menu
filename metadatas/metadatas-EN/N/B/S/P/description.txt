@@ -1,0 +1,8 @@
+MLB baseball with all 1998 teams and stadiums and full seasons.
+
+Genre: Sports
+Developer: Iguana Entertainment
+Publisher: Acclaim
+Release: 1998-08 (Europe)
+ESRB rating (USA): E
+ROM code: NBSP

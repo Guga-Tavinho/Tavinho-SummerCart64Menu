@@ -1,0 +1,8 @@
+Elmo teaches the alphabet in simple stages for young children.
+
+Genre: Educational
+Developer: Realtime Associates
+Publisher: NewKidCo
+Release: 1999-11-15 (USA)
+ESRB rating (USA): EC
+ROM code: NELE

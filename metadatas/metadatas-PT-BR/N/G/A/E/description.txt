@@ -1,0 +1,8 @@
+Luta em 3D com criação de personagens e muitos estilos de combate.
+
+Gênero: Luta
+Empresa: Konami
+Lançamento: 1998-10-07 (EUA)
+Classificação ESRB (EUA): T
+Site: https://www.konami.com
+Código da ROM: NGAE

@@ -1,0 +1,4 @@
+Simulador de pachinko com máquinas reais japonesas.
+
+Gênero: Cassino
+Código da ROM: NPPJ

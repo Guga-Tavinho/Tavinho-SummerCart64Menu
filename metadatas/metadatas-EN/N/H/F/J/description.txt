@@ -1,0 +1,6 @@
+Hanafuda, the traditional Japanese card game, with several modes and opponents.
+
+Genre: Board and card
+Company: Altron
+Release: 1999-11 (Japan)
+ROM code: NHFJ

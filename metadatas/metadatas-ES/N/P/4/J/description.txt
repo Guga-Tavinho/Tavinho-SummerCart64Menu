@@ -1,0 +1,7 @@
+Béisbol japonés con jugadores cabezones, equipos reales y un modo para crear una estrella.
+
+Género: Deportes
+Empresa: Konami
+Lanzamiento: 1997-03 (Japón)
+Sitio web: https://www.konami.com
+Código de la ROM: NP4J

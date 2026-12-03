@@ -1,0 +1,4 @@
+Pachinko simulator with real Japanese machines.
+
+Genre: Casino
+ROM code: NPPJ

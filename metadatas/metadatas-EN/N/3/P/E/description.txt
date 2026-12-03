@@ -1,0 +1,9 @@
+Baseball with the 1999 MLB teams, play-by-play commentary and full seasons.
+
+Genre: Sports
+Developer: Treyarch
+Publisher: EA Sports
+Release: 1999-03-22 (USA)
+ESRB rating (USA): E
+Website: https://www.ea.com
+ROM code: N3PE

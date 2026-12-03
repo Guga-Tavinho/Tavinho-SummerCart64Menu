@@ -1,0 +1,9 @@
+Dos juegos de lucha en uno: una versión con personajes cabezones y otra de aspecto realista.
+
+Género: Lucha
+Desarrollo: Culture Brain
+Distribución: Natsume
+Lanzamiento: 1998-07-31 (EE. UU.)
+Clasificación ESRB (EE. UU.): T
+Sitio web: https://www.natsume.com
+Código de la ROM: NFDE

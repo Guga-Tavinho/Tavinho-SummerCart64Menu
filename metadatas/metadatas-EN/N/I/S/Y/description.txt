@@ -1,0 +1,8 @@
+Soccer with national teams from around the world, commentary and games for up to four players.
+
+Genre: Sports
+Company: Konami
+Release: 2000-09 (Europe)
+ESRB rating (USA): E
+Website: https://www.konami.com
+ROM code: NISY

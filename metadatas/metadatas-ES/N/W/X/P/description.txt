@@ -1,0 +1,8 @@
+Lucha libre de la WWF con el sistema de agarres de AKI, modo carrera y creación de luchador.
+
+Género: Lucha libre
+Desarrollo: AKI Corporation
+Distribución: THQ
+Lanzamiento: 1999-10 (Europa)
+Clasificación ESRB (EE. UU.): T
+Código de la ROM: NWXP

@@ -1,0 +1,8 @@
+Baloncesto de la NBA con modo simulación y el modo Jam de dos contra dos lleno de mates.
+
+Género: Deportes
+Desarrollo: Acclaim Studios Austin
+Distribución: Acclaim
+Lanzamiento: 2000-01 (Europa)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NJAP

@@ -1,0 +1,8 @@
+Hockey sobre hielo arcade con Wayne Gretzky, tres contra tres y mucha velocidad.
+
+Género: Deportes
+Desarrollo: Atari Games
+Distribución: Midway
+Lanzamiento: 1998-02 (Japón)
+Clasificación ESRB (EE. UU.): KA
+Código de la ROM: NWGJ

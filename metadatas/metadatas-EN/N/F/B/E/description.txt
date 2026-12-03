@@ -1,0 +1,7 @@
+Arcade NFL football with 2000 rosters, a play editor and up to four players.
+
+Genre: Sports
+Company: Midway
+Release: 2000-09-12 (USA)
+ESRB rating (USA): E
+ROM code: NFBE

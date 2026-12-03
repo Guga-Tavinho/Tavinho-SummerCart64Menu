@@ -1,0 +1,9 @@
+Arcade racing with cars to buy and upgrade, changing weather and up to four players.
+
+Genre: Racing
+Developer: Snowblind Studios
+Publisher: Kemco
+Release: 1998-11-23 (USA)
+ESRB rating (USA): E
+Website: https://www.kemco.jp
+ROM code: NRCE

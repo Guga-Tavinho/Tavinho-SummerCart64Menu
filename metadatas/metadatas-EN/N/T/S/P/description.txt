@@ -1,0 +1,6 @@
+Tennis with several modes, tournaments and four-player doubles.
+
+Genre: Sports
+Company: Hudson Soft
+Release: 1999 (Europe)
+ROM code: NTSP

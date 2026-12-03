@@ -1,0 +1,8 @@
+Corridas em asfalto e terra com ajustes do carro e duelos para dois jogadores.
+
+Gênero: Corrida
+Desenvolvimento: Genki
+Publicação: Ocean
+Lançamento: 1997-07 (Japão)
+Classificação ESRB (EUA): E
+Código da ROM: NMRJ

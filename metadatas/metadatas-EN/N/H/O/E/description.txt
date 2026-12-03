@@ -1,0 +1,8 @@
+NHL ice hockey with real teams, fights and up to four players.
+
+Genre: Sports
+Company: Konami
+Release: 1999-04-05 (USA)
+ESRB rating (USA): E
+Website: https://www.konami.com
+ROM code: NHOE

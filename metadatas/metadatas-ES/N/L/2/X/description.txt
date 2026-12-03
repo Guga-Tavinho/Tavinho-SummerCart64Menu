@@ -1,0 +1,9 @@
+Rally con coches licenciados, campeonato con equipo y reparaciones, y modo para cuatro.
+
+Género: Carreras
+Desarrollo: Saffire
+Distribución: Kemco
+Lanzamiento: 2000-02 (Europa)
+Clasificación ESRB (EE. UU.): E
+Sitio web: https://www.kemco.jp
+Código de la ROM: NL2X

@@ -1,0 +1,9 @@
+Street bike and motocross racing, with stunts and a track editor.
+
+Genre: Racing
+Developer: Snowblind Studios
+Publisher: Kemco
+Release: 2000-03-27 (USA)
+ESRB rating (USA): E
+Website: https://www.kemco.jp
+ROM code: NGBE

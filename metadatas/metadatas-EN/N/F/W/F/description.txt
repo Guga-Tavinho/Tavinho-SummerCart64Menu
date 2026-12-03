@@ -1,0 +1,9 @@
+Formula One with the official drivers and circuits of the 1997 season.
+
+Genre: Racing
+Developer: Paradigm Entertainment
+Publisher: Nintendo
+Release: 1999-07 (France)
+ESRB rating (USA): E
+Website: https://www.nintendo.com
+ROM code: NFWF

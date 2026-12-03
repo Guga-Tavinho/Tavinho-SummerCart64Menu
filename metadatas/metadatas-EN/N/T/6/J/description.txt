@@ -1,0 +1,7 @@
+Tetris with new modes, including one that uses a heart rate sensor.
+
+Genre: Puzzle
+Developer: Amtex
+Publisher: Seta
+Release: 1998-11 (Japan)
+ROM code: NT6J

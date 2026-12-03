@@ -1,0 +1,8 @@
+3D fighting with character creation and many fighting styles.
+
+Genre: Fighting
+Company: Konami
+Release: 1998-03 (Japan)
+ESRB rating (USA): T
+Website: https://www.konami.com
+ROM code: NGAJ

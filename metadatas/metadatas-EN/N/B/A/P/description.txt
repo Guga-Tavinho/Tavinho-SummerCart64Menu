@@ -1,0 +1,8 @@
+NBA basketball with smooth moves, seasons and games for up to four players.
+
+Genre: Sports
+Company: Konami
+Release: 1998 (Europe)
+ESRB rating (USA): E
+Website: https://www.konami.com
+ROM code: NBAP

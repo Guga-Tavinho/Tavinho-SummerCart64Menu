@@ -1,0 +1,8 @@
+Lucha libre de la WWF con modo historia ramificado, creación de luchador y muchos modos.
+
+Género: Lucha libre
+Desarrollo: AKI Corporation
+Distribución: THQ
+Lanzamiento: 2000-11-17 (EE. UU.)
+Clasificación ESRB (EE. UU.): T
+Código de la ROM: NW4E

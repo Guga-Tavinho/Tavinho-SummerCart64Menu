@@ -1,0 +1,9 @@
+Coast-to-coast arcade racing across the USA, from San Francisco to Washington.
+
+Genre: Racing
+Developer: Midway
+Publisher: Nintendo
+Release: 1996-12-03 (USA)
+ESRB rating (USA): E
+Website: https://www.nintendo.com
+ROM code: NCUE

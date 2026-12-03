@@ -1,0 +1,7 @@
+Simulação de haras: crie e treine cavalos de corrida para vencer as provas G1.
+
+Gênero: Simulação
+Empresa: Konami
+Lançamento: 1999-04 (Japão)
+Site: https://www.konami.com
+Código da ROM: NGSJ

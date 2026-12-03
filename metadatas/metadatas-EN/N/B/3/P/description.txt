@@ -1,0 +1,8 @@
+Shoot colored bubbles and match three of a kind to pop them before they come down.
+
+Genre: Puzzle
+Developer: Taito
+Publisher: Acclaim
+Release: 1998-11 (Europe)
+ESRB rating (USA): E
+ROM code: NB3P

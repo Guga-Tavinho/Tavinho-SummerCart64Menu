@@ -1,0 +1,9 @@
+NBA basketball with Kobe Bryant, real players, seasons and four-player games.
+
+Genre: Sports
+Developer: Left Field Productions
+Publisher: Nintendo
+Release: 1999-11-08 (USA)
+ESRB rating (USA): E
+Website: https://www.nintendo.com
+ROM code: NCKE

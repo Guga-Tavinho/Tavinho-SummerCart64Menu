@@ -1,0 +1,9 @@
+Casino con blackjack, póquer, ruleta, dados, tragaperras y más.
+
+Género: Casino
+Desarrollo: Westwood Studios
+Distribución: Electronic Arts
+Lanzamiento: 1998-12-01 (EE. UU.)
+Clasificación ESRB (EE. UU.): KA
+Sitio web: https://www.ea.com
+Código de la ROM: NGNE

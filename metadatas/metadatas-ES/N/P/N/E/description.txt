@@ -1,0 +1,9 @@
+Intercambia bloques para alinear colores y hacer combos contra los entrenadores del anime Pokémon.
+
+Género: Puzle
+Desarrollo: Nintendo Software Technology
+Distribución: Nintendo
+Lanzamiento: 2000-09-25 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Sitio web: https://www.nintendo.com
+Código de la ROM: NPNE

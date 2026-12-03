@@ -1,0 +1,9 @@
+Formula One with the official teams and circuits of the 1996 season and technical setup.
+
+Genre: Racing
+Developer: Human Entertainment
+Publisher: Ubisoft
+Release: 1997-03 (Japan)
+ESRB rating (USA): KA
+Website: https://www.ubisoft.com
+ROM code: NHGJ

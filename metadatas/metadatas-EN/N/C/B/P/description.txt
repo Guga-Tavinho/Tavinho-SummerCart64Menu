@@ -1,0 +1,9 @@
+Puzzle game: place bombs and blocks to blow up targets and claim territories.
+
+Genre: Puzzle
+Developer: Realtime Associates
+Publisher: Kemco
+Release: 1999-06 (Europe)
+ESRB rating (USA): E
+Website: https://www.kemco.jp
+ROM code: NCBP

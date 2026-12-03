@@ -1,0 +1,6 @@
+Family Stadium series baseball with Japanese teams and arcade gameplay.
+
+Genre: Sports
+Company: Namco
+Release: 1997-11 (Japan)
+ROM code: NFSJ

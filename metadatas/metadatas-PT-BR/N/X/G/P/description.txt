@@ -1,0 +1,8 @@
+Basquete arcade da NBA, dois contra dois, com enterradas e criação de jogador.
+
+Gênero: Esporte
+Desenvolvimento: Funcom
+Publicação: Midway
+Lançamento: 1997-09 (Europa)
+Classificação ESRB (EUA): KA
+Código da ROM: NXGP

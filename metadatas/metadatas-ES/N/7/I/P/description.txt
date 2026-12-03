@@ -1,0 +1,9 @@
+Fútbol con selecciones y clubes licenciados en amistosos, ligas y torneos.
+
+Género: Deportes
+Desarrollo: EA Canada
+Distribución: EA Sports
+Lanzamiento: 1997-03 (Europa)
+Clasificación ESRB (EE. UU.): KA
+Sitio web: https://www.ea.com
+Código de la ROM: N7IP

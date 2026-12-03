@@ -1,0 +1,6 @@
+Turn-based strategy with giant robots from many anime series brought together in one story.
+
+Genre: Strategy
+Company: Banpresto
+Release: 1999-10 (Japan)
+ROM code: NS4J

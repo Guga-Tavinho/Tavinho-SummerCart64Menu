@@ -1,0 +1,9 @@
+First-person adventure: Del Cottonwood solves puzzles in four towers to save the kingdom.
+
+Genre: Adventure
+Developer: Infinite Ventures
+Publisher: Kemco
+Release: 1999-07 (Europe)
+ESRB rating (USA): E
+Website: https://www.kemco.jp
+ROM code: NSGP

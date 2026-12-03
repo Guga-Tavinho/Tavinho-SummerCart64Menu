@@ -1,0 +1,9 @@
+Earthworm Jim travels through his own mind in 3D to recover his sanity.
+
+Genre: Platformer
+Developer: VIS Entertainment
+Publisher: Interplay
+Release: 1999-12 (Europe)
+ESRB rating (USA): E
+Website: https://www.interplay.com
+ROM code: NJMP

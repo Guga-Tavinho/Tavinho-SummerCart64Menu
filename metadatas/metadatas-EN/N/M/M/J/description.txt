@@ -1,0 +1,7 @@
+Mahjong against computer opponents with Japanese rules.
+
+Genre: Board and card
+Company: Konami
+Release: 1996-12 (Japan)
+Website: https://www.konami.com
+ROM code: NMMJ
