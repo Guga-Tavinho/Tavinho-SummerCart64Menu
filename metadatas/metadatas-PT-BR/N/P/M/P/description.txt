@@ -1,7 +1,0 @@
-Gerencie um clube de futebol inglês: contratações, táticas e finanças.
-
-Gênero: Esporte
-Empresa: Gremlin Interactive
-Lançamento: 1999-09 (Europa)
-Classificação ESRB (EUA): E
-Código da ROM: NPMP

@@ -1,6 +1,0 @@
-Simulador de pachinko con máquinas reales para jugar todo el año.
-
-Género: Casino
-Empresa: Seta
-Lanzamiento: 1998-05 (Japón)
-Código de la ROM: NPCJ

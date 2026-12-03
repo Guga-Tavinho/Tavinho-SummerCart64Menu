@@ -1,8 +1,0 @@
-WWF wrestling with AKI's grappling system, career mode and wrestler creation.
-
-Genre: Wrestling
-Developer: AKI Corporation
-Publisher: THQ
-Release: 2000-09 (Japan)
-ESRB rating (USA): T
-ROM code: NWXJ

@@ -1,8 +1,0 @@
-Combate de carros armados viajando no tempo, com veículos que andam na água e no ar.
-
-Gênero: Corrida
-Desenvolvimento: Luxoflux
-Publicação: Activision
-Lançamento: 2000-02-01 (EUA)
-Classificação ESRB (EUA): T
-Código da ROM: NVGE

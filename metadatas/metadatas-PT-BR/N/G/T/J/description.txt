@@ -1,8 +1,0 @@
-Corridas de carros de turismo em circuitos do Japão e do mundo.
-
-Gênero: Corrida
-Desenvolvimento: Imagineer
-Publicação: Ocean
-Lançamento: 1998-10 (Japão)
-Classificação ESRB (EUA): E
-Código da ROM: NGTJ

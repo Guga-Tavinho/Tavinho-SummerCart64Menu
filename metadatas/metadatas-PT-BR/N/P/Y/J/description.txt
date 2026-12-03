@@ -1,6 +1,0 @@
-Puyo Puyo com estrelas que limpam a tela: junte quatro bolinhas da mesma cor para estourá-las.
-
-Gênero: Quebra-cabeça
-Empresa: Compile
-Lançamento: 1997-10 (Japão)
-Código da ROM: NPYJ

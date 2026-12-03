@@ -1,7 +1,0 @@
-Lucha libre con los luchadores de la New Japan Pro-Wrestling y modo temporada.
-
-Género: Lucha libre
-Desarrollo: Yuke's
-Distribución: Hudson Soft
-Lanzamiento: 1998-01 (Japón)
-Código de la ROM: NTOJ

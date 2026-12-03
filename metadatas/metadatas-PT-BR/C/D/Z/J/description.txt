@@ -1,6 +1,0 @@
-Editor de jogos de nave: crie fases, inimigos e músicas do seu próprio shoot 'em up em 3D.
-
-Gênero: Nave (shoot 'em up)
-Empresa: Athena
-Lançamento: 1998-06 (Japão)
-Código da ROM: CDZJ

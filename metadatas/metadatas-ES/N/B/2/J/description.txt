@@ -1,7 +1,0 @@
-Baloncesto con los equipos y jugadores de la NBA, temporada, playoffs y hasta cuatro jugadores.
-
-Género: Deportes
-Empresa: Konami
-Lanzamiento: 1998-01 (Japón)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NB2J

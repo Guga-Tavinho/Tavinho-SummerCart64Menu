@@ -1,6 +1,0 @@
-Shoot 'em up maker: design the stages, enemies and music of your own 3D shooter.
-
-Genre: Shoot 'em up
-Company: Athena
-Release: 1998-06 (Japan)
-ROM code: CDZJ

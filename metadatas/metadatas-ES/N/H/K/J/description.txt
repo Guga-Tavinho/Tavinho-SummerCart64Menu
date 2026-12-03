@@ -1,8 +1,0 @@
-Dos juegos de lucha en uno: una versión con personajes cabezones y otra de aspecto realista.
-
-Género: Lucha
-Desarrollo: Culture Brain
-Distribución: Natsume
-Lanzamiento: 1997-12 (Japón)
-Clasificación ESRB (EE. UU.): T
-Código de la ROM: NHKJ

@@ -1,7 +1,0 @@
-3D chess with several difficulty levels and lessons for beginners.
-
-Genre: Board and card
-Company: Titus
-Release: 1998-06-10 (USA)
-ESRB rating (USA): E
-ROM code: NVCE

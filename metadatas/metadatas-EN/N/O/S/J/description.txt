@@ -1,6 +1,0 @@
-Sumo wrestling with real wrestlers, training and tournaments.
-
-Genre: Sports
-Company: Bottom Up
-Release: 1997-11 (Japan)
-ROM code: NOSJ

@@ -1,8 +1,0 @@
-Off-road truck racing on dirt tracks, with jumps and upgrades.
-
-Genre: Racing
-Developer: Avalanche Software
-Publisher: Midway
-Release: 1998-06-01 (USA)
-ESRB rating (USA): E
-ROM code: NOFE

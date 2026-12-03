@@ -1,6 +1,0 @@
-Shogi, o xadrez japonês, contra uma inteligência artificial com vários níveis.
-
-Gênero: Tabuleiro e cartas
-Empresa: ASCII
-Lançamento: 1998-12 (Japão)
-Código da ROM: NS3J

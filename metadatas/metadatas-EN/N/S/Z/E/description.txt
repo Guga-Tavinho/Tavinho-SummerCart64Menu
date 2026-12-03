@@ -1,8 +1,0 @@
-Arcade NFL football with the 2001 teams and over-the-top plays.
-
-Genre: Sports
-Developer: Point of View
-Publisher: Midway
-Release: 2001-11-28 (USA)
-ESRB rating (USA): E
-ROM code: NSZE

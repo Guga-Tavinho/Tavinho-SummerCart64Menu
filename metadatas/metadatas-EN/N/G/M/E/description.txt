@@ -1,7 +1,0 @@
-Goemon and friends in 2.5D platforming across old Japan, with two-player co-op.
-
-Genre: Platformer
-Company: Konami
-Release: 1999-09-15 (USA)
-ESRB rating (USA): E
-ROM code: NGME

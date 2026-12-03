@@ -1,6 +1,0 @@
-Tennis with several modes, tournaments and four-player doubles.
-
-Genre: Sports
-Company: Hudson Soft
-Release: 1998-10 (Japan)
-ROM code: NTSJ

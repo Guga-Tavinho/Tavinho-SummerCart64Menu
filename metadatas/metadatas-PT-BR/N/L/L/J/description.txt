@@ -1,7 +1,0 @@
-Batalhas de robôs em arenas futuristas, com peças para personalizar sua máquina.
-
-Gênero: Ação
-Desenvolvimento: Yuke's
-Publicação: Hudson Soft
-Lançamento: 1999-05 (Japão)
-Código da ROM: NLLJ

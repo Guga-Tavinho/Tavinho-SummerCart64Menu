@@ -1,7 +1,0 @@
-Cría, entrena y corre con purasangres para ganar las grandes carreras de Japón.
-
-Género: Simulación
-Desarrollo: ParityBit
-Distribución: Media Factory
-Lanzamiento: 2001-08 (Japón)
-Código de la ROM: NDAJ

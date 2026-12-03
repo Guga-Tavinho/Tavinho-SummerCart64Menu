@@ -1,7 +1,0 @@
-Tetris con modos nuevos, incluido uno que usa un sensor de pulso.
-
-Género: Puzle
-Desarrollo: Amtex
-Distribución: Seta
-Lanzamiento: 1998-11 (Japón)
-Código de la ROM: NT6J

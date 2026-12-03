@@ -1,8 +1,0 @@
-Tactical strategy: lead a rebel army against a corrupt empire, with choices that change the story.
-
-Genre: Strategy
-Developer: Quest
-Publisher: Atlus
-Release: 2000-10-07 (USA)
-ESRB rating (USA): T
-ROM code: NOBE

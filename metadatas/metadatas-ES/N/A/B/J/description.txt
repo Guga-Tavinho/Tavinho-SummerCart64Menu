@@ -1,8 +1,0 @@
-Hoverboard: trucos y carreras sobre una tabla flotante en pistas llenas de rampas.
-
-Género: Deportes
-Desarrollo: Human Entertainment
-Distribución: Gaga
-Lanzamiento: 1998-03 (Japón)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NABJ

@@ -1,8 +1,0 @@
-Real-time strategy: Terran, Protoss and Zerg fight over the Koprulu sector.
-
-Genre: Strategy
-Developer: Mass Media
-Publisher: Nintendo
-Release: 2000-06-13 (USA)
-ESRB rating (USA): T
-ROM code: NSQE

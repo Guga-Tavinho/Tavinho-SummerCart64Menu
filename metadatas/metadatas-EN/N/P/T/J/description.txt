@@ -1,6 +1,0 @@
-Party Puyo Puyo: match colored blobs in duels for up to four players.
-
-Genre: Puzzle
-Company: Compile
-Release: 1999-12 (Japan)
-ROM code: NPTJ

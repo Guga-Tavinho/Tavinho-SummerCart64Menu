@@ -1,8 +1,0 @@
-Carreras con coches con forma de animales y armas para frenar a los rivales.
-
-Género: Carreras
-Desarrollo: Vivid Image
-Distribución: Ubisoft
-Lanzamiento: 1998-12-04 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NCSE

@@ -1,8 +1,0 @@
-Arcade two-on-two NBA basketball with big dunks and NBC presentation.
-
-Genre: Sports
-Developer: Eurocom
-Publisher: Midway
-Release: 1999-10-31 (USA)
-ESRB rating (USA): E
-ROM code: NSOE

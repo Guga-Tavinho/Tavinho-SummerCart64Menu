@@ -1,7 +1,0 @@
-Provas olímpicas de atletismo, natação, ginástica e mais, com competição para até quatro jogadores.
-
-Gênero: Esporte
-Empresa: Konami
-Lançamento: 2000-09 (Europa)
-Classificação ESRB (EUA): E
-Código da ROM: N3HP

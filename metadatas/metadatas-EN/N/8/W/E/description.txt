@@ -1,8 +1,0 @@
-The official 1998 World Cup game, with all 32 national teams and the stadiums of France.
-
-Genre: Sports
-Developer: EA Canada
-Publisher: EA Sports
-Release: 1998-05-18 (USA)
-ESRB rating (USA): E
-ROM code: N8WE

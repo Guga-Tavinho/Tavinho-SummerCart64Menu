@@ -1,8 +1,0 @@
-Lucha libre de la WWF con creación de luchadores y varios tipos de combate.
-
-Género: Lucha libre
-Desarrollo: Iguana West
-Distribución: Acclaim
-Lanzamiento: 1998-08-11 (EE. UU.)
-Clasificación ESRB (EE. UU.): T
-Código de la ROM: NWWE

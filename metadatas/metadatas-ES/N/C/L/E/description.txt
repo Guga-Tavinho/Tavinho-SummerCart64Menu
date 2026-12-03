@@ -1,8 +1,0 @@
-Carreras arcade por California, de playas y montañas a pistas locas.
-
-Género: Carreras
-Desarrollo: Atari Games
-Distribución: Midway
-Lanzamiento: 1999-02-28 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NCLE

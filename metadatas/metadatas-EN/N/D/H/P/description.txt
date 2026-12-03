@@ -1,8 +1,0 @@
-3D fighting between masked heroes in the style of Japanese superhero shows.
-
-Genre: Fighting
-Developer: Produce!
-Publisher: Hudson Soft
-Release: 1998-04 (Europe)
-ESRB rating (USA): T
-ROM code: NDHP

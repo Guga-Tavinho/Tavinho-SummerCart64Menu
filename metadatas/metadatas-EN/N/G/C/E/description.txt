@@ -1,8 +1,0 @@
-Touring car racing on circuits in Japan and around the world.
-
-Genre: Racing
-Developer: Imagineer
-Publisher: Ocean
-Release: 1998-08-31 (USA)
-ESRB rating (USA): E
-ROM code: NGCE

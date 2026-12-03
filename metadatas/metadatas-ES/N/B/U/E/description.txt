@@ -1,8 +1,0 @@
-El clásico de burbujas: apunta, rebota en las paredes y explota grupos del mismo color.
-
-Género: Puzle
-Desarrollo: Taito
-Distribución: Acclaim
-Lanzamiento: 1998-04-30 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NBUE

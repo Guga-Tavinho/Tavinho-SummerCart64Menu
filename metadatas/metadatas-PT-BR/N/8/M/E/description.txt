@@ -1,7 +1,0 @@
-Futebol americano com jogadas táticas, temporada completa e até quatro jogadores.
-
-Gênero: Esporte
-Empresa: EA Sports
-Lançamento: 1997-10-31 (EUA)
-Classificação ESRB (EUA): KA
-Código da ROM: N8ME

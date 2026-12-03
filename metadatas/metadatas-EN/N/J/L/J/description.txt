@@ -1,6 +1,0 @@
-Soccer with the clubs and players of Japan's J.League.
-
-Genre: Sports
-Company: Electronic Arts
-Release: 1997-03 (Japan)
-ROM code: NJLJ

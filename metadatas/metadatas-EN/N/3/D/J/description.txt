@@ -1,6 +1,0 @@
-Doraemon and friends explore a town in trouble using gadgets from the future.
-
-Genre: Platformer
-Company: Epoch
-Release: 2000-07 (Japan)
-ROM code: N3DJ

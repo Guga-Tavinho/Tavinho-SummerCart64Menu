@@ -1,6 +1,0 @@
-Mahjong with lessons and tips to learn and improve your play.
-
-Genre: Board and card
-Company: Seta
-Release: 2000-04 (Japan)
-ROM code: NIMJ

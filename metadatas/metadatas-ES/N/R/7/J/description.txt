@@ -1,7 +1,0 @@
-RPG con combates de robots: monta tu equipo y explora los siete mares.
-
-Género: RPG
-Desarrollo: Red Company
-Distribución: Hudson Soft
-Lanzamiento: 1999-12 (Japón)
-Código de la ROM: NR7J

@@ -1,6 +1,0 @@
-Juego de fiesta romántico: hasta cuatro jugadores compiten por una cita con minijuegos.
-
-Género: Fiesta
-Empresa: Hudson Soft
-Lanzamiento: 1998-12 (Japón)
-Código de la ROM: NGLJ

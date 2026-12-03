@@ -1,8 +1,0 @@
-Basquete universitário americano com mais de cem times.
-
-Gênero: Esporte
-Desenvolvimento: Z-Axis
-Publicação: Fox Interactive
-Lançamento: 1998-10-31 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NF9E

@@ -1,7 +1,0 @@
-Arcade seven-on-seven American football with no penalties and over-the-top plays.
-
-Genre: Sports
-Company: Midway
-Release: 1999-07-31 (USA)
-ESRB rating (USA): E
-ROM code: NBIE

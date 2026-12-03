@@ -1,7 +1,0 @@
-Matamarcianos vertical clásico de la serie Star Soldier, con gráficos 3D.
-
-Género: Matamarcianos
-Empresa: Hudson Soft
-Lanzamiento: 1998-07 (Japón)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NS6J

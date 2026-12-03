@@ -1,7 +1,0 @@
-Boliche profissional com regras reais, efeitos na bola e torneios.
-
-Gênero: Esporte
-Empresa: THQ
-Lançamento: 1999-12-23 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NOWE

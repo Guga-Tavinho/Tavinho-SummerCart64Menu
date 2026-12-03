@@ -1,6 +1,0 @@
-Editor de fotos con tema de Mario: usa imágenes de tarjetas SmartMedia y crea montajes.
-
-Género: Simulación
-Empresa: Tokyo Electron
-Lanzamiento: 1998-12 (Japón)
-Código de la ROM: NMPJ

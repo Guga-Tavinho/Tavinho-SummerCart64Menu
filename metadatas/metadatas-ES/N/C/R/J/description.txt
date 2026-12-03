@@ -1,8 +1,0 @@
-Carreras de cochecitos de juguete: vence rivales, gana piezas y monta el coche ideal.
-
-Género: Carreras
-Desarrollo: Locomotive
-Distribución: THQ
-Lanzamiento: 1998-07 (Japón)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NCRJ

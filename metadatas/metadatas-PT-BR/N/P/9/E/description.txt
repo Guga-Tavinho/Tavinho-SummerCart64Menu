@@ -1,7 +1,0 @@
-Ms. Pac-Man percorre labirintos 3D cheios de enigmas para derrotar a bruxa Mesmerelda.
-
-Gênero: Quebra-cabeça
-Empresa: Namco
-Lançamento: 2000-11-12 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NP9E

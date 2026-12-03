@@ -1,8 +1,0 @@
-Bomberman em mundos 3D: bombas para resolver enigmas e vencer chefes, ou batalhas para quatro.
-
-Gênero: Ação
-Desenvolvimento: Hudson Soft
-Publicação: Nintendo
-Lançamento: 1997-11 (Europa)
-Classificação ESRB (EUA): E
-Código da ROM: NBMP

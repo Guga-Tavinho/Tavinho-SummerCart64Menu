@@ -1,8 +1,0 @@
-3D NBA basketball with five-on-five games and an arcade mode.
-
-Genre: Sports
-Developer: Iguana West
-Publisher: Acclaim
-Release: 1998-12-04 (USA)
-ESRB rating (USA): E
-ROM code: NB9E

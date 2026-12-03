@@ -1,6 +1,0 @@
-Black bass fishing tournament with real lures and gear.
-
-Genre: Fishing
-Company: Visco
-Release: 2000-04 (Japan)
-ROM code: NVBJ

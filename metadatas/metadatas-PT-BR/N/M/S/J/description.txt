@@ -1,6 +1,0 @@
-Shogi, o xadrez japonês, com a inteligência artificial de Morita Kazuro.
-
-Gênero: Tabuleiro e cartas
-Empresa: Seta
-Lançamento: 1998-04 (Japão)
-Código da ROM: NMSJ

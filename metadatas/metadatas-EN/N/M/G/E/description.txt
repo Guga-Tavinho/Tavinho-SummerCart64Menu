@@ -1,7 +1,0 @@
-Formula One with detailed simulation, car setup and circuits around the world.
-
-Genre: Racing
-Company: Ubisoft
-Release: 1999-09-02 (USA)
-ESRB rating (USA): E
-ROM code: NMGE

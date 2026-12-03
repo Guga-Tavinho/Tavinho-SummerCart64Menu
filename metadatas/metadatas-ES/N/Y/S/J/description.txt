@@ -1,8 +1,0 @@
-Los Yoshis recorren un libro ilustrado comiendo fruta para devolver la alegría a su isla.
-
-Género: Plataformas
-Desarrollo: Nintendo EAD
-Distribución: Nintendo
-Lanzamiento: 1997-12 (Japón)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NYSJ

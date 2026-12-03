@@ -1,7 +1,0 @@
-Ajedrez en 3D con varios niveles de dificultad y lecciones para principiantes.
-
-Género: Tablero y cartas
-Empresa: Titus
-Lanzamiento: 1998-06-10 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NVCE

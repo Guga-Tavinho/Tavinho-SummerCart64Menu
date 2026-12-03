@@ -1,8 +1,0 @@
-Fútbol americano de la NFL con plantillas de 2000, temporada completa y hasta cuatro jugadores.
-
-Género: Deportes
-Desarrollo: High Voltage Software
-Distribución: Acclaim
-Lanzamiento: 2000-08-23 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NQCE

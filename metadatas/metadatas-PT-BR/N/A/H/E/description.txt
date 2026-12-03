@@ -1,8 +1,0 @@
-Versão moderna do clássico Asteroids: destrua rochas espaciais e naves inimigas.
-
-Gênero: Nave (shoot 'em up)
-Desenvolvimento: Syrox Developments
-Publicação: Crave
-Lançamento: 1999-12-14 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NAHE

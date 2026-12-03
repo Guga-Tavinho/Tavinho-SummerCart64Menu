@@ -1,8 +1,0 @@
-Luke Skywalker dirige el Escuadrón Rogue en misiones con X-wings y otras naves rebeldes.
-
-Género: Disparos
-Desarrollo: Factor 5
-Distribución: LucasArts
-Lanzamiento: 1999-01 (Europa)
-Clasificación ESRB (EE. UU.): T
-Código de la ROM: NRSP

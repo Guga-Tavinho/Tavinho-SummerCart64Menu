@@ -1,7 +1,0 @@
-Hóquei no gelo da NHL com times reais, brigas e até quatro jogadores.
-
-Gênero: Esporte
-Empresa: Konami
-Lançamento: 1999-04-05 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NHOE

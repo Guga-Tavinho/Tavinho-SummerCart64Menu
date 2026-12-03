@@ -1,7 +1,0 @@
-Rally con coches licenciados en tramos de tierra, nieve y asfalto.
-
-Género: Carreras
-Desarrollo: Genki
-Distribución: SouthPeak Interactive
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NRAJ

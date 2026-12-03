@@ -1,6 +1,0 @@
-Sumo con luchadores reales, entrenamiento y torneos.
-
-Género: Deportes
-Empresa: Bottom Up
-Lanzamiento: 1997-11 (Japón)
-Código de la ROM: NOSJ

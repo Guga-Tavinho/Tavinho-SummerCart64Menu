@@ -1,8 +1,0 @@
-Combates en 3D con los 151 Pokémon originales, minijuegos y el Transfer Pak para usar tu equipo.
-
-Género: Estrategia
-Desarrollo: HAL Laboratory
-Distribución: Nintendo
-Lanzamiento: 2000 (Alemania)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NPOD

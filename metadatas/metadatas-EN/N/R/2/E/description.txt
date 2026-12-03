@@ -1,8 +1,0 @@
-Arcade racing across the USA with huge jumps, shortcuts and stunts.
-
-Genre: Racing
-Developer: Atari Games
-Publisher: Midway
-Release: 1998-11-10 (USA)
-ESRB rating (USA): E
-ROM code: NR2E

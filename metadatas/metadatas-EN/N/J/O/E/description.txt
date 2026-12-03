@@ -1,7 +1,0 @@
-The Jeopardy! quiz show: pick categories and answer in the form of a question.
-
-Genre: Quiz
-Company: GameTek
-Release: 1998-02-25 (USA)
-ESRB rating (USA): E
-ROM code: NJOE

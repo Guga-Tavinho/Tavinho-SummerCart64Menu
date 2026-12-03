@@ -1,8 +1,0 @@
-Controle o corpo de animais robóticos para consertar uma estação espacial cheia de bichos.
-
-Gênero: Plataforma
-Desenvolvimento: DMA Design
-Publicação: Take-Two Interactive
-Lançamento: 1998-10-21 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NSVE

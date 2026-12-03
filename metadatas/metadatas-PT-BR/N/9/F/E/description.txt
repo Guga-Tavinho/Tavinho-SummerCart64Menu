@@ -1,8 +1,0 @@
-Futebol com ligas e clubes do mundo todo, além de seleções e campeonatos personalizados.
-
-Gênero: Esporte
-Desenvolvimento: EA Canada
-Publicação: EA Sports
-Lançamento: 1998-11-30 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: N9FE

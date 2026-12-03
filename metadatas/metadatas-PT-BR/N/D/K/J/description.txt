@@ -1,8 +1,0 @@
-Luta em 3D entre guerreiros e criaturas pelo controle das dimensões.
-
-Gênero: Luta
-Desenvolvimento: Kronos Digital Entertainment
-Publicação: Vic Tokai
-Lançamento: 1998-03 (Japão)
-Classificação ESRB (EUA): T
-Código da ROM: NDKJ

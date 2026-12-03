@@ -1,6 +1,0 @@
-Hanafuda, el juego de cartas tradicional japonés, con varios modos y rivales.
-
-Género: Tablero y cartas
-Empresa: Altron
-Lanzamiento: 1999-11 (Japón)
-Código de la ROM: NHFJ

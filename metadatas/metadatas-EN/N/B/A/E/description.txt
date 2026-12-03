@@ -1,7 +1,0 @@
-NBA basketball with smooth moves, seasons and games for up to four players.
-
-Genre: Sports
-Company: Konami
-Release: 1998-02-10 (USA)
-ESRB rating (USA): E
-ROM code: NBAE

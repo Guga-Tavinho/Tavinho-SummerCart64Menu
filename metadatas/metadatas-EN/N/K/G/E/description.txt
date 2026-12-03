@@ -1,8 +1,0 @@
-MLB baseball with Ken Griffey Jr. and all the 1998 teams and stadiums.
-
-Genre: Sports
-Developer: Angel Studios
-Publisher: Nintendo
-Release: 1998-05-31 (USA)
-ESRB rating (USA): E
-ROM code: NKGE

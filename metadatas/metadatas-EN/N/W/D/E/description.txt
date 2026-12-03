@@ -1,8 +1,0 @@
-Agent Jean-Luc Cougar storms a terrorist base, using cover to shoot.
-
-Genre: Shooter
-Developer: Omega Force
-Publisher: Koei
-Release: 1999-09-30 (USA)
-ESRB rating (USA): T
-ROM code: NWDE

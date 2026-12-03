@@ -1,6 +1,0 @@
-Sumo wrestling with official wrestlers and tournaments, mixing strategy and bouts.
-
-Genre: Sports
-Company: Bottom Up
-Release: 1999-03 (Japan)
-ROM code: NO2J

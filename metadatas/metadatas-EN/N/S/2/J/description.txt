@@ -1,6 +1,0 @@
-Plan and run a city: zoning, roads, power, taxes and disasters.
-
-Genre: Simulation
-Company: Imagineer
-Release: 1998-01 (Japan)
-ROM code: NS2J

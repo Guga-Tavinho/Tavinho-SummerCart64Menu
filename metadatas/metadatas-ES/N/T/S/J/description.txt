@@ -1,6 +1,0 @@
-Tenis con varios modos, torneos y partidos de dobles para cuatro.
-
-Género: Deportes
-Empresa: Hudson Soft
-Lanzamiento: 1998-10 (Japón)
-Código de la ROM: NTSJ

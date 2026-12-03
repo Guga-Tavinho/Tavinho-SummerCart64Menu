@@ -1,8 +1,0 @@
-Donkey Kong and four friends recover the golden bananas stolen by King K. Rool.
-
-Genre: Platformer
-Developer: Rare
-Publisher: Nintendo
-Release: 1999-12-06 (Europe)
-ESRB rating (USA): E
-ROM code: NDOP

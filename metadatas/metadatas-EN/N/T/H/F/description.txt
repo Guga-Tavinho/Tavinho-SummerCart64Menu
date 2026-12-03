@@ -1,8 +1,0 @@
-Buzz Lightyear crosses town to rescue Woody, based on the Pixar film.
-
-Genre: Platformer
-Developer: Traveller's Tales
-Publisher: Activision
-Release: 2000 (France)
-ESRB rating (USA): E
-ROM code: NTHF

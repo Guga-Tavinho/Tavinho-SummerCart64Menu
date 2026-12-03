@@ -1,8 +1,0 @@
-Paper-style RPG: Mario gathers the Star Spirits to save Peach from Bowser.
-
-Genre: RPG
-Developer: Intelligent Systems
-Publisher: Nintendo
-Release: 2001-02-05 (USA)
-ESRB rating (USA): E
-ROM code: NMQE

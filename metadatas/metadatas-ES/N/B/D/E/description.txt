@@ -1,8 +1,0 @@
-Bomberman en una aventura de plataformas en 3D para rescatar a la princesa Millian.
-
-Género: Plataformas
-Desarrollo: Hudson Soft
-Distribución: Nintendo
-Lanzamiento: 1998-09-01 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NBDE

@@ -1,8 +1,0 @@
-Hockey sobre hielo arcade con equipos y jugadores de la NHL de 1997-98.
-
-Género: Deportes
-Desarrollo: Atari Games
-Distribución: Midway
-Lanzamiento: 1997-12-03 (EE. UU.)
-Clasificación ESRB (EE. UU.): KA
-Código de la ROM: NW8E

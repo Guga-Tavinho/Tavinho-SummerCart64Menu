@@ -1,8 +1,0 @@
-Luke Skywalker lidera o Esquadrão Rogue em missões com X-wings e outras naves rebeldes.
-
-Gênero: Tiro
-Desenvolvimento: Factor 5
-Publicação: LucasArts
-Lançamento: 1999-08 (Japão)
-Classificação ESRB (EUA): T
-Código da ROM: NRSJ

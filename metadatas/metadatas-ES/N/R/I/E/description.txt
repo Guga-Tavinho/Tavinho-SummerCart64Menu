@@ -1,8 +1,0 @@
-Tetris con cuadrados de oro y plata hechos con piezas, construyendo maravillas del mundo.
-
-Género: Puzle
-Desarrollo: H2O Interactive
-Distribución: Nintendo
-Lanzamiento: 1999-07-31 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NRIE

@@ -1,7 +1,0 @@
-Basquete com os times e jogadores da NBA, temporada, playoffs e até quatro jogadores.
-
-Gênero: Esporte
-Empresa: Konami
-Lançamento: 1999-04-07 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NB2E

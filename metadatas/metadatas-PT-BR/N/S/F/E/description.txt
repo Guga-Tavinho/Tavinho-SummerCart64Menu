@@ -1,8 +1,0 @@
-Corridas arcade por São Francisco com saltos gigantes, atalhos e batidas espetaculares.
-
-Gênero: Corrida
-Desenvolvimento: Atari Games
-Publicação: Midway
-Lançamento: 1997-11-08 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NSFE

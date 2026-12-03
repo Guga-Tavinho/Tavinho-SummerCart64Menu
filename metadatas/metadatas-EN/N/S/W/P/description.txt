@@ -1,8 +1,0 @@
-Dash Rendar helps the Rebels between Episodes V and VI, with space and on-foot battles.
-
-Genre: Shooter
-Developer: LucasArts
-Publisher: Nintendo
-Release: 1997-03 (Europe)
-ESRB rating (USA): T
-ROM code: NSWP

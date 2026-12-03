@@ -1,8 +1,0 @@
-Mario explora el castillo de Peach y mundos 3D en cuadros para recuperar las estrellas de Bowser.
-
-Género: Plataformas
-Desarrollo: Nintendo EAD
-Distribución: Nintendo
-Lanzamiento: 1997-03-01 (Europa)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NSMP

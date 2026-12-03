@@ -1,7 +1,0 @@
-Manage an English football club: transfers, tactics and finances.
-
-Genre: Sports
-Company: Gremlin Interactive
-Release: 1999-09 (Europe)
-ESRB rating (USA): E
-ROM code: NPMP

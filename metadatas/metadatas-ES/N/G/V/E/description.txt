@@ -1,8 +1,0 @@
-Glover, un guante mágico, guía una bola por niveles llenos de acertijos para salvar el reino.
-
-Género: Plataformas
-Desarrollo: Interactive Studios
-Distribución: Hasbro Interactive
-Lanzamiento: 1998-10-31 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NGVE

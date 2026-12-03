@@ -1,6 +1,0 @@
-Shogi with the artificial intelligence of master Yoshiharu Habu.
-
-Genre: Board and card
-Company: Seta
-Release: 1996-06 (Japan)
-ROM code: NSHJ

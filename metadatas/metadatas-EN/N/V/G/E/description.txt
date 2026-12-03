@@ -1,8 +1,0 @@
-Vehicular combat across time, with cars that drive on water and fly.
-
-Genre: Racing
-Developer: Luxoflux
-Publisher: Activision
-Release: 2000-02-01 (USA)
-ESRB rating (USA): T
-ROM code: NVGE

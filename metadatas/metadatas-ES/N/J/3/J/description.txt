@@ -1,7 +1,0 @@
-Fútbol de selecciones con comentarios en japonés y partidos para hasta cuatro jugadores.
-
-Género: Deportes
-Empresa: Konami
-Lanzamiento: 1997-09 (Japón)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NJ3J

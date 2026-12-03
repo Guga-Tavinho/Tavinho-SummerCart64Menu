@@ -1,7 +1,0 @@
-Ultra-fast podracing across the planets of Star Wars Episode I.
-
-Genre: Racing
-Company: LucasArts
-Release: 1999-05-19 (USA)
-ESRB rating (USA): E
-ROM code: NEPE

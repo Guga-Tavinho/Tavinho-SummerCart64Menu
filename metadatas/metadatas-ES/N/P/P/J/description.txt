@@ -1,4 +1,0 @@
-Simulador de pachinko con máquinas japonesas reales.
-
-Género: Casino
-Código de la ROM: NPPJ

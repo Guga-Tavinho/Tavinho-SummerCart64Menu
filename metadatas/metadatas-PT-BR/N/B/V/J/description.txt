@@ -1,8 +1,0 @@
-Bomberman e Pommy viajam por planetas para enfrentar a Astral Knights, com batalhas para quatro.
-
-Gênero: Ação
-Desenvolvimento: Hudson Soft
-Publicação: Vatical
-Lançamento: 1999-12 (Japão)
-Classificação ESRB (EUA): E
-Código da ROM: NBVJ

@@ -1,7 +1,0 @@
-3D fighting with character creation and many fighting styles.
-
-Genre: Fighting
-Company: Konami
-Release: 1998-10-07 (USA)
-ESRB rating (USA): T
-ROM code: NGAE

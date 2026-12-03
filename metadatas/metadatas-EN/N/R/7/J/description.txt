@@ -1,7 +1,0 @@
-RPG with robot battles: build your team and explore the seven seas.
-
-Genre: RPG
-Developer: Red Company
-Publisher: Hudson Soft
-Release: 1999-12 (Japan)
-ROM code: NR7J

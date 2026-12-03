@@ -1,7 +1,0 @@
-Basquete da NBA com times de 1999-2000 e partidas para até quatro jogadores.
-
-Gênero: Esporte
-Empresa: Konami
-Lançamento: 2000-02-18 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NWZE

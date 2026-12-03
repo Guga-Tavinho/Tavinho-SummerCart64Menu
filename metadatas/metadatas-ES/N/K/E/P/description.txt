@@ -1,7 +1,0 @@
-Shooter sobre raíles en Marte: hasta cuatro jugadores disparan a criaturas alienígenas.
-
-Género: Disparos
-Empresa: Kemco
-Lanzamiento: 1998 (Europa)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NKEP

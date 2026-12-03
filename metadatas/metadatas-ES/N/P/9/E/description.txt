@@ -1,7 +1,0 @@
-Ms. Pac-Man recorre laberintos 3D llenos de acertijos para derrotar a la bruja Mesmerelda.
-
-Género: Puzle
-Empresa: Namco
-Lanzamiento: 2000-11-12 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NP9E

@@ -1,7 +1,0 @@
-Crie, treine e corra com cavalos puro-sangue para vencer as grandes corridas do Japão.
-
-Gênero: Simulação
-Desenvolvimento: ParityBit
-Publicação: Media Factory
-Lançamento: 2001-08 (Japão)
-Código da ROM: NDAJ

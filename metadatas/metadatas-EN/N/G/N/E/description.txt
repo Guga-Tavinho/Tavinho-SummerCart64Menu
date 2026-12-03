@@ -1,8 +1,0 @@
-Casino with blackjack, poker, roulette, craps, slot machines and more.
-
-Genre: Casino
-Developer: Westwood Studios
-Publisher: Electronic Arts
-Release: 1998-12-01 (USA)
-ESRB rating (USA): KA
-ROM code: NGNE

@@ -1,8 +1,0 @@
-Elwood Blues reúne a la banda en fases de plataformas con música, baile y jefes.
-
-Género: Plataformas
-Desarrollo: Player 1
-Distribución: Titus
-Lanzamiento: 2000-11-17 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NBPE

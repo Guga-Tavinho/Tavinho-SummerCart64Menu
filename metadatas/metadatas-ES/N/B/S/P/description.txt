@@ -1,8 +1,0 @@
-Béisbol de la MLB con todos los equipos y estadios de 1998 y temporada completa.
-
-Género: Deportes
-Desarrollo: Iguana Entertainment
-Distribución: Acclaim
-Lanzamiento: 1998-08 (Europa)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NBSP

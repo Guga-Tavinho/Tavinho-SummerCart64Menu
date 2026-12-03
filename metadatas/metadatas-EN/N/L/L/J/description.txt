@@ -1,7 +1,0 @@
-Robot battles in futuristic arenas, with parts to customize your machine.
-
-Genre: Action
-Developer: Yuke's
-Publisher: Hudson Soft
-Release: 1999-05 (Japan)
-ROM code: NLLJ

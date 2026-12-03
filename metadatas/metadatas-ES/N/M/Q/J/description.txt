@@ -1,8 +1,0 @@
-RPG con estilo de papel: Mario reúne a los Star Spirits para salvar a Peach de Bowser.
-
-Género: RPG
-Desarrollo: Intelligent Systems
-Distribución: Nintendo
-Lanzamiento: 2000-08-11 (Japón)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NMQJ

@@ -1,7 +1,0 @@
-Fórmula 1 con los pilotos y circuitos oficiales de la temporada 1999.
-
-Género: Carreras
-Empresa: Ubisoft
-Lanzamiento: 2000-12 (Europa)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NFRP

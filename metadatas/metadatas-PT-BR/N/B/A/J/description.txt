@@ -1,7 +1,0 @@
-Basquete da NBA com movimentos fluidos, temporada e partidas para até quatro jogadores.
-
-Gênero: Esporte
-Empresa: Konami
-Lançamento: 1998-01 (Japão)
-Classificação ESRB (EUA): E
-Código da ROM: NBAJ

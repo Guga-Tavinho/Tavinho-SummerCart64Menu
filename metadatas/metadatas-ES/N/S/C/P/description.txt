@@ -1,7 +1,0 @@
-Starshot, malabarista de un circo espacial, viaja por planetas para salvar su circo.
-
-Género: Plataformas
-Empresa: Infogrames
-Lanzamiento: 1998-12 (Europa)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NSCP

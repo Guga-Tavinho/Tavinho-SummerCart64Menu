@@ -1,8 +1,0 @@
-Supercross com pilotos e pistas oficiais, temporada e editor de pistas.
-
-Gênero: Corrida
-Desenvolvimento: MBL Research
-Publicação: EA Sports
-Lançamento: 2000-02 (Europa)
-Classificação ESRB (EUA): E
-Código da ROM: NSXP

@@ -1,6 +1,0 @@
-Juego de tablero de detectives: resuelve casos y sigue pistas con hasta cuatro jugadores.
-
-Género: Tablero y cartas
-Empresa: Imagineer
-Lanzamiento: 1998-10 (Japón)
-Código de la ROM: N64J

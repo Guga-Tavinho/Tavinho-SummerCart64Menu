@@ -1,8 +1,0 @@
-Six arcade classics: Defender, Joust, Robotron 2084, Sinistar, Root Beer Tapper and Spy Hunter.
-
-Genre: Compilation
-Developer: Digital Eclipse
-Publisher: Midway
-Release: 2000-11-14 (USA)
-ESRB rating (USA): E
-ROM code: NAIE

@@ -1,6 +1,0 @@
-Aventura de estilo RPG con personajes cabezones y combates de la serie Flying Dragon.
-
-Género: RPG
-Empresa: Culture Brain
-Lanzamiento: 1999-01 (Japón)
-Código de la ROM: NDCJ

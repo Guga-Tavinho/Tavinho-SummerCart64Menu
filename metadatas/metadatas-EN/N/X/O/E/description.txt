@@ -1,8 +1,0 @@
-Arcade racing through exotic places, from Atlantis to Mars, with wacky cars.
-
-Genre: Racing
-Developer: Gratuitous Games
-Publisher: Midway
-Release: 2000-10-17 (USA)
-ESRB rating (USA): E
-ROM code: NXOE

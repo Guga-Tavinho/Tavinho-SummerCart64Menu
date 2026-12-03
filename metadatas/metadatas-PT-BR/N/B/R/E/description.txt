@@ -1,8 +1,0 @@
-Boliche no espaço com pistas malucas, itens especiais e até quatro jogadores.
-
-Gênero: Esporte
-Desenvolvimento: Player 1
-Publicação: Crave
-Lançamento: 1998-11-24 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NBRE

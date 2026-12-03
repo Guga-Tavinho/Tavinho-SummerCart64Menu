@@ -1,8 +1,0 @@
-Pilote um helicóptero de ataque em missões para deter um terrorista com uma arma nuclear.
-
-Gênero: Tiro
-Desenvolvimento: Pacific Coast Power & Light
-Publicação: THQ
-Lançamento: 2000-03 (Europa)
-Classificação ESRB (EUA): E
-Código da ROM: NCEP

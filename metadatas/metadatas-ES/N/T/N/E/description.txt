@@ -1,8 +1,0 @@
-Tenis con jugadores profesionales reales, torneos y partidos de dobles.
-
-Género: Deportes
-Desarrollo: Smart Dog
-Distribución: Ubisoft
-Lanzamiento: 1999-08-31 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NTNE

@@ -1,8 +1,0 @@
-Boxeo arcade con luchadores exagerados, golpes especiales y el modo Rumble para KO rápidos.
-
-Género: Deportes
-Desarrollo: Point of View
-Distribución: Midway
-Lanzamiento: 2000-11-13 (EE. UU.)
-Clasificación ESRB (EE. UU.): T
-Código de la ROM: N22E

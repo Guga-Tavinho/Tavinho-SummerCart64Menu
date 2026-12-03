@@ -1,8 +1,0 @@
-Rali com carros licenciados, campeonato com equipe e manutenção, e modo para quatro.
-
-Gênero: Corrida
-Desenvolvimento: Saffire
-Publicação: Kemco
-Lançamento: 1999-12-03 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NL2E

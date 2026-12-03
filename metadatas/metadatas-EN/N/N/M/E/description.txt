@@ -1,8 +1,0 @@
-Namco classics: Pac-Man, Ms. Pac-Man, Galaga, Galaxian, Pole Position and Dig Dug.
-
-Genre: Compilation
-Developer: Mass Media
-Publisher: Namco
-Release: 1999-10-31 (USA)
-ESRB rating (USA): E
-ROM code: NNME

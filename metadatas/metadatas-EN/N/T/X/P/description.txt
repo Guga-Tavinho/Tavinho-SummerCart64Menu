@@ -1,8 +1,0 @@
-Taz the Tasmanian Devil delivers a fragile crate without wrecking it on the way.
-
-Genre: Platformer
-Developer: Zed Two
-Publisher: Infogrames
-Release: 2000-08 (Europe)
-ESRB rating (USA): E
-ROM code: NTXP

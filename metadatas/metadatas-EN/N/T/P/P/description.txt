@@ -1,8 +1,0 @@
-Tetris on a 3D sphere: drop pieces to dig to the core and free the robots.
-
-Genre: Puzzle
-Developer: H2O Interactive
-Publisher: Nintendo
-Release: 1998-02 (Europe)
-ESRB rating (USA): KA
-ROM code: NTPP

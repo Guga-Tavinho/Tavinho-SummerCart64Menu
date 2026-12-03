@@ -1,6 +1,0 @@
-Japanese baseball with big-headed players, a basic edition with 2001 season teams.
-
-Genre: Sports
-Company: Konami
-Release: 2001-03 (Japan)
-ROM code: NPEJ

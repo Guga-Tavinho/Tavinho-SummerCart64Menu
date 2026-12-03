@@ -1,6 +1,0 @@
-Puyo Puyo with screen-clearing suns: match four blobs of a color to pop them.
-
-Genre: Puzzle
-Company: Compile
-Release: 1997-10 (Japan)
-ROM code: NPYJ

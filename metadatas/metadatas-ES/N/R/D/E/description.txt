@@ -1,8 +1,0 @@
-Boxeo arcade con luchadores caricaturescos, golpes especiales y modo campeonato.
-
-Género: Deportes
-Desarrollo: Point of View
-Distribución: Midway
-Lanzamiento: 1999-10-31 (EE. UU.)
-Clasificación ESRB (EE. UU.): T
-Código de la ROM: NRDE

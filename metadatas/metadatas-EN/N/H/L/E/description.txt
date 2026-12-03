@@ -1,8 +1,0 @@
-NHL ice hockey with 1997-98 teams and players and games for up to four.
-
-Genre: Sports
-Developer: Sculptured Software
-Publisher: Acclaim
-Release: 1998-02-26 (USA)
-ESRB rating (USA): KA
-ROM code: NHLE

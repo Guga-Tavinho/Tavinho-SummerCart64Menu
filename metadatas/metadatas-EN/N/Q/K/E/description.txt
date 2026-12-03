@@ -1,7 +1,0 @@
-First-person shooter in dark, monster-filled fortresses, with two-player deathmatch.
-
-Genre: First-person shooter
-Company: Midway
-Release: 1998-04-28 (USA)
-ESRB rating (USA): M
-ROM code: NQKE

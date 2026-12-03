@@ -1,6 +1,0 @@
-Combates con las figuras B-Daman, que disparan canicas en arenas.
-
-Género: Acción
-Empresa: Hudson Soft
-Lanzamiento: 1998-07 (Japón)
-Código de la ROM: NB6J

@@ -1,8 +1,0 @@
-Pesca de robalo em torneios: escolha iscas, barcos e pontos de pesca em vários lagos.
-
-Gênero: Pesca
-Desenvolvimento: Mass Media
-Publicação: THQ
-Lançamento: 1999-12-16 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NB4E

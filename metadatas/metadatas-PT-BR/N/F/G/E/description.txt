@@ -1,8 +1,0 @@
-Luta em 3D com pontuação: vença por nocaute, queda do ringue ou golpes especiais.
-
-Gênero: Luta
-Desenvolvimento: Opus
-Publicação: SouthPeak Interactive
-Lançamento: 2000-07-14 (EUA)
-Classificação ESRB (EUA): T
-Código da ROM: NFGE

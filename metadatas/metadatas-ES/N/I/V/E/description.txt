@@ -1,8 +1,0 @@
-El clásico Space Invaders en 3D, con nuevos jefes, armas y modo para dos jugadores.
-
-Género: Matamarcianos
-Desarrollo: Z-Axis
-Distribución: Activision
-Lanzamiento: 1999-11-30 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NIVE

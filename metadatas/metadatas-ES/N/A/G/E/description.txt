@@ -1,8 +1,0 @@
-Carreras de naves que vuelan a ras de suelo en circuitos futuristas.
-
-Género: Carreras
-Desarrollo: Locomotive
-Distribución: ASCII
-Lanzamiento: 1998-04-30 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NAGE

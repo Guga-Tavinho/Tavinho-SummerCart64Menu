@@ -1,6 +1,0 @@
-Puyo Puyo de fiesta: junta bolitas de colores en duelos para hasta cuatro jugadores.
-
-Género: Puzle
-Empresa: Compile
-Lanzamiento: 1999-12 (Japón)
-Código de la ROM: NPTJ

@@ -1,8 +1,0 @@
-Toy car racing: beat rivals, win parts and build your ideal car.
-
-Genre: Racing
-Developer: Locomotive
-Publisher: THQ
-Release: 1999-03 (Europe)
-ESRB rating (USA): E
-ROM code: NCRP

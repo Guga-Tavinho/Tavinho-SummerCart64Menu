@@ -1,6 +1,0 @@
-Japanese baseball with big-headed players, real teams and a mode to create a star.
-
-Genre: Sports
-Company: Konami
-Release: 1997-03 (Japan)
-ROM code: NP4J

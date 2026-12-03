@@ -1,8 +1,0 @@
-WWF pro wrestling with wrestler creation and several match types.
-
-Genre: Wrestling
-Developer: Iguana West
-Publisher: Acclaim
-Release: 1998-08 (Europe)
-ESRB rating (USA): T
-ROM code: NWWP

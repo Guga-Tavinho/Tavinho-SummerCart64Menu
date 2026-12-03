@@ -1,8 +1,0 @@
-Bomberman and Pommy travel across planets to face the Astral Knights, with four-player battles.
-
-Genre: Action
-Developer: Hudson Soft
-Publisher: Vatical
-Release: 2000-05-28 (USA)
-ESRB rating (USA): E
-ROM code: NBVE

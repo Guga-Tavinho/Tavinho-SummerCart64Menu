@@ -1,8 +1,0 @@
-Fórmula 1 con los equipos y circuitos oficiales de la temporada 1996 y reglajes técnicos.
-
-Género: Carreras
-Desarrollo: Human Entertainment
-Distribución: Ubisoft
-Lanzamiento: 1997-09-30 (EE. UU.)
-Clasificación ESRB (EE. UU.): KA
-Código de la ROM: NHGE

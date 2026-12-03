@@ -1,8 +1,0 @@
-Quebra-cabeça: posicione bombas e blocos para detonar os alvos e conquistar territórios.
-
-Gênero: Quebra-cabeça
-Desenvolvimento: Realtime Associates
-Publicação: Kemco
-Lançamento: 1999-06 (Europa)
-Classificação ESRB (EUA): E
-Código da ROM: NCBP

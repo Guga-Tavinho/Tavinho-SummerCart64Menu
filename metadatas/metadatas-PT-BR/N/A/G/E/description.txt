@@ -1,8 +1,0 @@
-Corridas de naves que flutuam a baixa altura em circuitos futuristas.
-
-Gênero: Corrida
-Desenvolvimento: Locomotive
-Publicação: ASCII
-Lançamento: 1998-04-30 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NAGE

@@ -1,8 +1,0 @@
-Lucha en 3D entre héroes enmascarados al estilo de las series japonesas de superhéroes.
-
-Género: Lucha
-Desarrollo: Produce!
-Distribución: Hudson Soft
-Lanzamiento: 1998-10-31 (EE. UU.)
-Clasificación ESRB (EE. UU.): T
-Código de la ROM: NDHE

@@ -1,6 +1,0 @@
-Puyo Puyo para festas: combine bolinhas coloridas em duelos para até quatro jogadores.
-
-Gênero: Quebra-cabeça
-Empresa: Compile
-Lançamento: 1999-12 (Japão)
-Código da ROM: NPTJ

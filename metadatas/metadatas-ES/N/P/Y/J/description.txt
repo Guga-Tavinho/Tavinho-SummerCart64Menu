@@ -1,6 +1,0 @@
-Puyo Puyo con soles que limpian la pantalla: junta cuatro bolitas del mismo color para explotarlas.
-
-Género: Puzle
-Empresa: Compile
-Lanzamiento: 1997-10 (Japón)
-Código de la ROM: NPYJ

@@ -1,7 +1,0 @@
-Fútbol americano con los equipos de la NFL de 2000, modo franquicia y hasta cuatro jugadores.
-
-Género: Deportes
-Empresa: EA Sports
-Lanzamiento: 2000-08-28 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NFLE

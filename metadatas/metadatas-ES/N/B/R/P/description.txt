@@ -1,8 +1,0 @@
-Bolos en el espacio con pistas locas, objetos especiales y hasta cuatro jugadores.
-
-Género: Deportes
-Desarrollo: Player 1
-Distribución: Crave
-Lanzamiento: 1999-07 (Europa)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NBRP

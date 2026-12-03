@@ -1,7 +1,0 @@
-Fútbol con selecciones de todo el mundo, comentarios y partidos para hasta cuatro jugadores.
-
-Género: Deportes
-Empresa: Konami
-Lanzamiento: 2000-08-03 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NISE

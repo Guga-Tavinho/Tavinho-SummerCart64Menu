@@ -1,7 +1,0 @@
-Pilote um robô gigante e destrua centenas de inimigos com chuvas de mísseis.
-
-Gênero: Nave (shoot 'em up)
-Desenvolvimento: Treasure
-Publicação: ESP
-Lançamento: 1999-09-03 (Japão)
-Código da ROM: NBNJ

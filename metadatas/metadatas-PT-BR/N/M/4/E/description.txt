@@ -1,8 +1,0 @@
-Luta em 3D com fatalities, armas e os guerreiros de Mortal Kombat contra Shinnok.
-
-Gênero: Luta
-Desenvolvimento: Eurocom
-Publicação: Midway
-Lançamento: 1998-06-24 (EUA)
-Classificação ESRB (EUA): M
-Código da ROM: NM4E

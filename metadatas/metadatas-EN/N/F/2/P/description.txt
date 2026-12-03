@@ -1,7 +1,0 @@
-Formula One with the official drivers and circuits of the 1998 season.
-
-Genre: Racing
-Developer: Paradigm Entertainment
-Publisher: Video System
-Release: 1999-09 (Europe)
-ROM code: NF2P

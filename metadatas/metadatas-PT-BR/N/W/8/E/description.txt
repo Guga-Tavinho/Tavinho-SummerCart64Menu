@@ -1,8 +1,0 @@
-Hóquei no gelo arcade com times e jogadores da NHL de 1997-98.
-
-Gênero: Esporte
-Desenvolvimento: Atari Games
-Publicação: Midway
-Lançamento: 1997-12-03 (EUA)
-Classificação ESRB (EUA): KA
-Código da ROM: NW8E

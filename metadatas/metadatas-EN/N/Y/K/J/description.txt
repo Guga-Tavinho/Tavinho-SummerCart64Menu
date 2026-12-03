@@ -1,6 +1,0 @@
-Murder mystery visual novel: investigate a killing aboard a cruise ship.
-
-Genre: Adventure
-Company: Athena
-Release: 1999-10 (Japan)
-ROM code: NYKJ

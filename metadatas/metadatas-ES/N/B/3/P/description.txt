@@ -1,8 +1,0 @@
-Dispara burbujas de colores y junta tres iguales para explotarlas antes de que bajen.
-
-Género: Puzle
-Desarrollo: Taito
-Distribución: Acclaim
-Lanzamiento: 1998-11 (Europa)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NB3P

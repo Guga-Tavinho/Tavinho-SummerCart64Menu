@@ -1,7 +1,0 @@
-Boxeo con leyendas y campeones reales, modo carrera y creación de boxeador.
-
-Género: Deportes
-Desarrollo: Black Ops Entertainment
-Distribución: EA Sports
-Lanzamiento: 1999-10 (Europa)
-Código de la ROM: NKKP

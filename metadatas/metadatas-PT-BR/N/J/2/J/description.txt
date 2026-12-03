@@ -1,7 +1,0 @@
-Ensine e cuide de Josette, uma garota robô, conversando e dando objetos para ela aprender.
-
-Gênero: Simulação
-Desenvolvimento: Givro
-Publicação: Enix
-Lançamento: 1996-11 (Japão)
-Código da ROM: NJ2J

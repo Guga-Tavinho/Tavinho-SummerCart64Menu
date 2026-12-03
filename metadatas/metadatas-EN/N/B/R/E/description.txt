@@ -1,8 +1,0 @@
-Bowling in space with wacky lanes, power-ups and up to four players.
-
-Genre: Sports
-Developer: Player 1
-Publisher: Crave
-Release: 1998-11-24 (USA)
-ESRB rating (USA): E
-ROM code: NBRE

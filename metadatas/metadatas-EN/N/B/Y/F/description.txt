@@ -1,8 +1,0 @@
-Flik, the ant from the Pixar movie, takes on the grasshoppers to save his colony.
-
-Genre: Platformer
-Developer: Traveller's Tales
-Publisher: Activision
-Release: 1999 (France)
-ESRB rating (USA): E
-ROM code: NBYF

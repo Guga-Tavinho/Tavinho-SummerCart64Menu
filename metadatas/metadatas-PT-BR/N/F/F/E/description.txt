@@ -1,8 +1,0 @@
-Briga de rua em 3D: quatro heróis enfrentam um culto que quer destruir o mundo.
-
-Gênero: Briga de rua (beat 'em up)
-Desenvolvimento: Core Design
-Publicação: Crave
-Lançamento: 1999-04-30 (EUA)
-Classificação ESRB (EUA): T
-Código da ROM: NFFE

@@ -1,8 +1,0 @@
-Arcade racing across California, from beaches and mountains to crazy tracks.
-
-Genre: Racing
-Developer: Atari Games
-Publisher: Midway
-Release: 1999-02-28 (USA)
-ESRB rating (USA): E
-ROM code: NCLE

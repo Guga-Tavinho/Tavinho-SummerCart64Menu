@@ -1,6 +1,0 @@
-Beisebol japonês com jogadores cabeçudos e times da temporada 2000.
-
-Gênero: Esporte
-Empresa: Konami
-Lançamento: 2000-04 (Japão)
-Código da ROM: NPAJ

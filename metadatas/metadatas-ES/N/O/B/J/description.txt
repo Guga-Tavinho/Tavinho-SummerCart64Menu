@@ -1,8 +1,0 @@
-Estrategia táctica: dirige un ejército rebelde contra un imperio corrupto, con decisiones que cambian la historia.
-
-Género: Estrategia
-Desarrollo: Quest
-Distribución: Atlus
-Lanzamiento: 1999-07 (Japón)
-Clasificación ESRB (EE. UU.): T
-Código de la ROM: NOBJ

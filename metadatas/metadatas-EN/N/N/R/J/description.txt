@@ -1,6 +1,0 @@
-Mahjong against professional opponents and challenges in game parlors.
-
-Genre: Board and card
-Company: Culture Brain
-Release: 1999-11 (Japan)
-ROM code: NNRJ

@@ -1,8 +1,0 @@
-Turn-based strategy: teams of worms battle with bazookas, exploding sheep and more.
-
-Genre: Strategy
-Developer: Team17
-Publisher: Infogrames
-Release: 2000-03-30 (USA)
-ESRB rating (USA): E
-ROM code: NADE

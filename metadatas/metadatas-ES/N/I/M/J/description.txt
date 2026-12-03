@@ -1,6 +1,0 @@
-Mahjong con lecciones y consejos para aprender y mejorar tu juego.
-
-Género: Tablero y cartas
-Empresa: Seta
-Lanzamiento: 2000-04 (Japón)
-Código de la ROM: NIMJ

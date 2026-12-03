@@ -1,8 +1,0 @@
-Arcade boxing with cartoonish fighters, special punches and a championship mode.
-
-Genre: Sports
-Developer: Point of View
-Publisher: Midway
-Release: 1999-10-31 (USA)
-ESRB rating (USA): T
-ROM code: NRDE

@@ -1,8 +1,0 @@
-The robot Marina grabs, shakes and throws everything to rescue Professor Theo.
-
-Genre: Platformer
-Developer: Treasure
-Publisher: Nintendo
-Release: 1998-01 (Europe)
-ESRB rating (USA): KA
-ROM code: NTMP

@@ -1,6 +1,0 @@
-Fútbol con los clubes y jugadores de la J.League japonesa.
-
-Género: Deportes
-Empresa: Electronic Arts
-Lanzamiento: 1997-03 (Japón)
-Código de la ROM: NJLJ

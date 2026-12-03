@@ -1,6 +1,0 @@
-Shogi, Japanese chess, with Kazuro Morita's artificial intelligence.
-
-Genre: Board and card
-Company: Seta
-Release: 1998-04 (Japan)
-ROM code: NMSJ

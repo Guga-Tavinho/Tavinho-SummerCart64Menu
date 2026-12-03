@@ -1,8 +1,0 @@
-Points-based 3D fighting: knockouts, ring-outs and special moves all score.
-
-Genre: Fighting
-Developer: Opus
-Publisher: Ocean
-Release: 1998 (Germany)
-ESRB rating (USA): T
-ROM code: NKAD

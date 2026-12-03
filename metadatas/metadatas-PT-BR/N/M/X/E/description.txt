@@ -1,8 +1,0 @@
-Motocross e supercross com acrobacias, editor de pistas e o clássico Excitebike.
-
-Gênero: Corrida
-Desenvolvimento: Left Field Productions
-Publicação: Nintendo
-Lançamento: 2000-04-30 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NMXE

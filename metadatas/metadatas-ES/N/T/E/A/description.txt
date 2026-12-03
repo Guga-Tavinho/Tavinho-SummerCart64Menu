@@ -1,8 +1,0 @@
-Snowboard con trucos y descensos de montaña, con física realista.
-
-Género: Deportes
-Desarrollo: Nintendo EAD
-Distribución: Nintendo
-Lanzamiento: 1998-04-01 (Japón / EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NTEA

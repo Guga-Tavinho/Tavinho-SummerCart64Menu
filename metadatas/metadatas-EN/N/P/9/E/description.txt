@@ -1,7 +1,0 @@
-Ms. Pac-Man runs through puzzle-filled 3D mazes to defeat the witch Mesmerelda.
-
-Genre: Puzzle
-Company: Namco
-Release: 2000-11-12 (USA)
-ESRB rating (USA): E
-ROM code: NP9E

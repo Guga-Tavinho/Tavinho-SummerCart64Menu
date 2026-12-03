@@ -1,6 +1,0 @@
-Juego de tablero con Goemon y sus amigos, cartas especiales y partidas para hasta cuatro.
-
-Género: Tablero y cartas
-Empresa: Konami
-Lanzamiento: 1999-12 (Japón)
-Código de la ROM: NGPJ

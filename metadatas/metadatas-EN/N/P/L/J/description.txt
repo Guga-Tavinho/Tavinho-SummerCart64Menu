@@ -1,6 +1,0 @@
-Baseball with Japanese teams and the arcade gameplay of the Power League series.
-
-Genre: Sports
-Company: Hudson Soft
-Release: 1997-08 (Japan)
-ROM code: NPLJ

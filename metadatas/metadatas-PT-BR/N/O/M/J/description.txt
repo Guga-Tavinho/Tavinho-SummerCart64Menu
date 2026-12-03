@@ -1,6 +1,0 @@
-Jogo de tabuleiro com monstros que você cria e evolui para vencer os rivais.
-
-Gênero: Tabuleiro e cartas
-Empresa: Bottom Up
-Lançamento: 1999-04 (Japão)
-Código da ROM: NOMJ

@@ -1,6 +1,0 @@
-Mahjong em 3D com vários adversários e regras japonesas.
-
-Gênero: Tabuleiro e cartas
-Empresa: Koei
-Lançamento: 1997-04 (Japão)
-Código da ROM: NMJJ

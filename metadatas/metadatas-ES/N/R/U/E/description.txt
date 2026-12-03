@@ -1,8 +1,0 @@
-Carreras futuristas en San Francisco con coches que despliegan alas y hacen acrobacias.
-
-Género: Carreras
-Desarrollo: Atari Games
-Distribución: Midway
-Lanzamiento: 2000-09-07 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NRUE

@@ -1,7 +1,0 @@
-Classic vertical shoot 'em up from the Star Soldier series, with 3D graphics.
-
-Genre: Shoot 'em up
-Company: Hudson Soft
-Release: 1998-12-15 (USA)
-ESRB rating (USA): E
-ROM code: NS6E

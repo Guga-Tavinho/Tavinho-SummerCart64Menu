@@ -1,8 +1,0 @@
-Tenis con Mario y sus amigos, golpes especiales y dobles para hasta cuatro jugadores.
-
-Género: Deportes
-Desarrollo: Camelot Software Planning
-Distribución: Nintendo
-Lanzamiento: 2000-11 (Europa)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NM8P

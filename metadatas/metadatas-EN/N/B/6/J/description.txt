@@ -1,6 +1,0 @@
-Battles with B-Daman figures that shoot marbles in arenas.
-
-Genre: Action
-Company: Hudson Soft
-Release: 1998-07 (Japan)
-ROM code: NB6J

@@ -1,6 +1,0 @@
-Coleção de jogos de cartas com tema de Alice no País das Maravilhas.
-
-Gênero: Cassino
-Empresa: Bottom Up
-Lançamento: 1998-08 (Japão)
-Código da ROM: NTCJ

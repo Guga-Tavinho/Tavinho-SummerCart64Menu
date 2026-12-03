@@ -1,8 +1,0 @@
-Basquete com os times e astros da NBA da temporada 1998-99, temporada completa e playoffs.
-
-Gênero: Esporte
-Desenvolvimento: NuFX
-Publicação: EA Sports
-Lançamento: 1998-12 (Europa)
-Classificação ESRB (EUA): E
-Código da ROM: N9BP

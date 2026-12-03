@@ -1,8 +1,0 @@
-Arcade boxing with over-the-top fighters, special punches and Rumble mode for quick knockouts.
-
-Genre: Sports
-Developer: Point of View
-Publisher: Midway
-Release: 2000-11-13 (USA)
-ESRB rating (USA): T
-ROM code: N22E

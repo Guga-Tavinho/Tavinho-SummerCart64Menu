@@ -1,6 +1,0 @@
-RPG en el que capturas y entrenas monstruos para luchar a tu lado.
-
-Género: RPG
-Empresa: Imagineer
-Lanzamiento: 1999-06 (Japón)
-Código de la ROM: NMZJ

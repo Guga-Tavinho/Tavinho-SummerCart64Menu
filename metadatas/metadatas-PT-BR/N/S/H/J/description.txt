@@ -1,6 +1,0 @@
-Shogi com a inteligência artificial do mestre Yoshiharu Habu.
-
-Gênero: Tabuleiro e cartas
-Empresa: Seta
-Lançamento: 1996-06 (Japão)
-Código da ROM: NSHJ

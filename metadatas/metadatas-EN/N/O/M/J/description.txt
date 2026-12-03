@@ -1,6 +1,0 @@
-Board game with monsters you raise and evolve to beat your rivals.
-
-Genre: Board and card
-Company: Bottom Up
-Release: 1999-04 (Japan)
-ROM code: NOMJ

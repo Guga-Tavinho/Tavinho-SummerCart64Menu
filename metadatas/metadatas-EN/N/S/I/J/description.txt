@@ -1,7 +1,0 @@
-Shiren the wanderer explores dungeons that change every visit to build a castle.
-
-Genre: RPG
-Developer: Chunsoft
-Publisher: Nintendo
-Release: 2000-09 (Japan)
-ROM code: NSIJ

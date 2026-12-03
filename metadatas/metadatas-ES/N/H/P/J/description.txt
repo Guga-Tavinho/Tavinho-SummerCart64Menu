@@ -1,6 +1,0 @@
-Simulador de pachinko con máquinas japonesas reales de la marca Heiwa.
-
-Género: Casino
-Empresa: Amtex
-Lanzamiento: 1997-11 (Japón)
-Código de la ROM: NHPJ

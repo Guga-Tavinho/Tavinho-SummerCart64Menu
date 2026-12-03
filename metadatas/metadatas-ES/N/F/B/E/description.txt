@@ -1,7 +1,0 @@
-Fútbol americano arcade de la NFL con plantillas de 2000, editor de jugadas y hasta cuatro jugadores.
-
-Género: Deportes
-Empresa: Midway
-Lanzamiento: 2000-09-12 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NFBE

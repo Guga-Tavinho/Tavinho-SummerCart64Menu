@@ -1,8 +1,0 @@
-Corridas da Indy Racing League com pilotos e pistas oficiais, além de carros de fórmula menores.
-
-Gênero: Corrida
-Desenvolvimento: Paradigm Entertainment
-Publicação: Infogrames
-Lançamento: 2000-06-09 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NICE

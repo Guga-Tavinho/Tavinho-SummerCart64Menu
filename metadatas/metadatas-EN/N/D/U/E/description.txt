@@ -1,8 +1,0 @@
-Daffy, as Duck Dodgers, collects atoms across planets to stop Marvin the Martian.
-
-Genre: Platformer
-Developer: Paradigm Entertainment
-Publisher: Infogrames
-Release: 2000-09-16 (USA)
-ESRB rating (USA): E
-ROM code: NDUE

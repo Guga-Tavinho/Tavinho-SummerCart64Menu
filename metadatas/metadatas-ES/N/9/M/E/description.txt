@@ -1,7 +1,0 @@
-Fútbol americano de la NFL con modo franquicia, editor de jugadas y hasta cuatro jugadores.
-
-Género: Deportes
-Empresa: EA Sports
-Lanzamiento: 1998-09-01 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: N9ME

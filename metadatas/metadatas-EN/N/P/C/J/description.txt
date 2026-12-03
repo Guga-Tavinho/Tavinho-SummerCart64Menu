@@ -1,6 +1,0 @@
-Pachinko simulator with real machines to play all year round.
-
-Genre: Casino
-Company: Seta
-Release: 1998-05 (Japan)
-ROM code: NPCJ

@@ -1,8 +1,0 @@
-Arcade racing around the world, from Paris to Egypt, with secret cars and stunts.
-
-Genre: Racing
-Developer: Eurocom
-Publisher: Nintendo
-Release: 1998-09-28 (USA)
-ESRB rating (USA): E
-ROM code: NCWE

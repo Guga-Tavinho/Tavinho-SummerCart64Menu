@@ -1,8 +1,0 @@
-Hóquei no gelo arcade com Wayne Gretzky, três contra três e muita velocidade.
-
-Gênero: Esporte
-Desenvolvimento: Atari Games
-Publicação: Midway
-Lançamento: 1996-11-11 (EUA)
-Classificação ESRB (EUA): KA
-Código da ROM: NWGE

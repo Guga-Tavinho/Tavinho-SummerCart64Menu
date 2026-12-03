@@ -1,8 +1,0 @@
-Ridge Racer arcade racing with drifting, classic tracks and up to four players.
-
-Genre: Racing
-Developer: Nintendo Software Technology
-Publisher: Nintendo
-Release: 2000-02-14 (USA)
-ESRB rating (USA): E
-ROM code: NRZE

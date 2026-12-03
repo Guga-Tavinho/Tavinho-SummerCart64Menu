@@ -1,8 +1,0 @@
-Corrida arcade de costa a costa pelos Estados Unidos, de São Francisco a Washington.
-
-Gênero: Corrida
-Desenvolvimento: Midway
-Publicação: Nintendo
-Lançamento: 1996-12-03 (EUA)
-Classificação ESRB (EUA): E
-Código da ROM: NCUE

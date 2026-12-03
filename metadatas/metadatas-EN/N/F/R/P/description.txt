@@ -1,7 +1,0 @@
-Formula One with the official drivers and circuits of the 1999 season.
-
-Genre: Racing
-Company: Ubisoft
-Release: 2000-12 (Europe)
-ESRB rating (USA): E
-ROM code: NFRP

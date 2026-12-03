@@ -1,8 +1,0 @@
-Estratégia em tempo real em 3D: comande as forças da GDI ou da Nod na disputa pelo Tiberium.
-
-Gênero: Estratégia
-Desenvolvimento: Looking Glass Studios
-Publicação: Nintendo
-Lançamento: 1999-07 (Europa)
-Classificação ESRB (EUA): T
-Código da ROM: NCCP

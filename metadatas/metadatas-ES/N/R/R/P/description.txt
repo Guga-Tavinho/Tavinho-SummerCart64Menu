@@ -1,7 +1,0 @@
-Carreras con descapotables licenciados, campeonato, dinero para mejoras y clima variable.
-
-Género: Carreras
-Empresa: Titus
-Lanzamiento: 1999-12 (Europa)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NRRP

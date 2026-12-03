@@ -1,8 +1,0 @@
-Xena y personajes de la serie de TV luchan en arenas 3D para hasta cuatro jugadores.
-
-Género: Lucha
-Desarrollo: Saffire
-Distribución: Titus
-Lanzamiento: 1999-12 (Europa)
-Clasificación ESRB (EE. UU.): T
-Código de la ROM: NXFP

@@ -1,8 +1,0 @@
-Tetris with Mickey and friends, magical pieces and two-player duels.
-
-Genre: Puzzle
-Developer: Capcom
-Publisher: Activision
-Release: 1999-09 (Europe)
-ESRB rating (USA): E
-ROM code: NMTP

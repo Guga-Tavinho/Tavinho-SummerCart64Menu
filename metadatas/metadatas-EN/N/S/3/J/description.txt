@@ -1,6 +1,0 @@
-Shogi, Japanese chess, against an AI with several difficulty levels.
-
-Genre: Board and card
-Company: ASCII
-Release: 1998-12 (Japan)
-ROM code: NS3J

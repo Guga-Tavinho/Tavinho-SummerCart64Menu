@@ -1,7 +1,0 @@
-Combates Pokémon en 3D; con el Transfer Pak puedes usar los monstruos de los juegos de Game Boy.
-
-Género: Estrategia
-Desarrollo: HAL Laboratory
-Distribución: Nintendo
-Lanzamiento: 1998-08 (Japón)
-Código de la ROM: CPSJ

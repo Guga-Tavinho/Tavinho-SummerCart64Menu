@@ -1,8 +1,0 @@
-Tetris en una esfera 3D: encaja piezas para cavar hasta el núcleo y liberar a los robots.
-
-Género: Puzle
-Desarrollo: H2O Interactive
-Distribución: Nintendo
-Lanzamiento: 1997-08-11 (EE. UU.)
-Clasificación ESRB (EE. UU.): KA
-Código de la ROM: NTPE

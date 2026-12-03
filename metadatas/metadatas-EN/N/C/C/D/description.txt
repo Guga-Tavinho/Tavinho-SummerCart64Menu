@@ -1,8 +1,0 @@
-Real-time strategy in 3D: command the GDI or Nod forces in the fight over Tiberium.
-
-Genre: Strategy
-Developer: Looking Glass Studios
-Publisher: Nintendo
-Release: 1999 (Germany)
-ESRB rating (USA): T
-ROM code: NCCD

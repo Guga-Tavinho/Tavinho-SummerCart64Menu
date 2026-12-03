@@ -1,8 +1,0 @@
-Monta coches y pilotos de LEGO pieza a pieza y compite contra los campeones.
-
-Género: Carreras
-Desarrollo: High Voltage Software
-Distribución: LEGO Media
-Lanzamiento: 1999-10-31 (EE. UU.)
-Clasificación ESRB (EE. UU.): E
-Código de la ROM: NLGE

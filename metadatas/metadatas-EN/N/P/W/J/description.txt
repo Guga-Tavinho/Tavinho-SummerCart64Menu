@@ -1,8 +1,0 @@
-Fly a hang glider, gyrocopter and rocket belt in challenges around Little States island.
-
-Genre: Simulation
-Developer: Paradigm Simulation
-Publisher: Nintendo
-Release: 1996-06-23 (Japan)
-ESRB rating (USA): KA
-ROM code: NPWJ

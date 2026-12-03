@@ -1,7 +1,0 @@
-Futebol com seleções, ligas e comentários, conhecido pela jogabilidade precisa.
-
-Gênero: Esporte
-Empresa: Konami
-Lançamento: 1997-06 (Europa)
-Classificação ESRB (EUA): E
-Código da ROM: NJPP

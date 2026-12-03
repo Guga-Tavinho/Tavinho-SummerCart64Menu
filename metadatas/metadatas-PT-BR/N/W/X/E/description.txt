@@ -1,8 +1,0 @@
-Luta livre da WWF com o sistema de agarrões da AKI, modo carreira e criação de lutador.
-
-Gênero: Luta livre
-Desenvolvimento: AKI Corporation
-Publicação: THQ
-Lançamento: 1999-10-31 (EUA)
-Classificação ESRB (EUA): T
-Código da ROM: NWXE

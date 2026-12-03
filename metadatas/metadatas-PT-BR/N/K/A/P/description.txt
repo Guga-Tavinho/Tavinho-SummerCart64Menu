@@ -1,8 +1,0 @@
-Luta em 3D com pontuação: nocautes, quedas do ringue e golpes especiais valem pontos.
-
-Gênero: Luta
-Desenvolvimento: Opus
-Publicação: Ocean
-Lançamento: 1998-03 (Europa)
-Classificação ESRB (EUA): T
-Código da ROM: NKAP

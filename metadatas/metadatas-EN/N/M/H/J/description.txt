@@ -1,6 +1,0 @@
-Mahjong against opponents travelling around Japan in classic matches.
-
-Genre: Board and card
-Company: Imagineer
-Release: 1997-08 (Japan)
-ROM code: NMHJ

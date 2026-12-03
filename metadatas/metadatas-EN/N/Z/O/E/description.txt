@@ -1,8 +1,0 @@
-Action strategy: drive tanks, build bases and command troops on other planets.
-
-Genre: Strategy
-Developer: Climax
-Publisher: Crave
-Release: 2000-03-01 (USA)
-ESRB rating (USA): E
-ROM code: NZOE
