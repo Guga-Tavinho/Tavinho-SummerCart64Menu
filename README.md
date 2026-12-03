@@ -7,6 +7,11 @@ Firmware by: **Tavinho.games**
 Siga no Instagram: **[@tavinho.games](https://instagram.com/tavinho.games)**  
 Inscreva-se no canal: **[youtube.com/@tavinho-games](https://youtube.com/@tavinho-games)**
 
+## Conheça o projeto em vídeo
+
+[![Assista ao vídeo: SummerCart64 com vídeos, capas e menu personalizado](assets/video-preview.png)](https://www.youtube.com/watch?v=KXETAlhkv7w&t=26s)
+
+Clique na imagem para assistir no YouTube.
 ---
 
 ## Sobre o projeto
