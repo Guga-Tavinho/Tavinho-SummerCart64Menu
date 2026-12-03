@@ -278,6 +278,12 @@ typedef struct {
     bool loading; /**< Flag to indicate if the box art is loading */
     surface_t *image; /**< Pointer to the box art image */
     FILE *video_file; /**< Pointer to an animated box art stream */
+    void *video_fil; /**< FatFs handle (FIL *) used to read the frames straight into the texture */
+    surface_t *video_back; /**< Second frame buffer, filled a piece at a time while the other one is shown */
+    uint32_t video_loading_frame; /**< Frame being read into video_back */
+    uint32_t video_loaded_bytes; /**< Bytes of video_loading_frame already read */
+    bool video_loading; /**< Flag to indicate if a frame is being read into video_back */
+    bool video_full_frames; /**< Read a whole frame per update instead of a time-limited piece (game details screen) */
     uint32_t video_frame_count; /**< Number of frames in the animated box art stream */
     uint32_t video_current_frame; /**< Current frame index in the animated box art stream */
     uint32_t video_displayed_frame; /**< Currently displayed frame index */

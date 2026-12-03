@@ -14,6 +14,7 @@
 #include "../sound.h"
 #include "constants.h"
 #include "utils/fs.h"
+#include <fatfs/ff.h>
 
 #define OLD_BOXART_DIRECTORY       "menu/boxart"
 #define METADATA_BASE_DIRECTORY    "menu/metadata"
@@ -21,6 +22,12 @@
 #define BOXART_VIDEO_MAGIC         "SC64VID"
 #define BOXART_VIDEO_HEADER_SIZE   (16)
 #define BOXART_VIDEO_DEFAULT_FPS   (10)
+/* boxart_front_small.bmv: 160x120 copy of the video, used by the file browser preview. */
+#define BOXART_VIDEO_SMALL_SUFFIX  "_small"
+/* Frames are read in pieces of up to this size, so the menu keeps drawing while a frame loads. */
+#define BOXART_VIDEO_CHUNK_SIZE    (8 * 1024)
+/* Time each menu frame may spend reading video in the file browser (microseconds). */
+#define BOXART_VIDEO_READ_BUDGET_US (12000)
 
 static const char *metadata_image_base_filename(file_image_type_t current_image_view) {
     switch (current_image_view) {
@@ -49,44 +56,63 @@ static uint16_t read_le16(uint8_t *buffer) {
     return buffer[0] | (buffer[1] << 8);
 }
 
-static bool boxart_video_read_frame(component_boxart_t *b) {
-    if (!b || !b->video_file || !b->image || !b->image->buffer) {
-        return false;
-    }
+static uint32_t boxart_video_frame_offset(component_boxart_t *b, uint32_t frame) {
+    return BOXART_VIDEO_HEADER_SIZE + (frame * b->video_frame_size);
+}
 
-    uint32_t row_size = b->image->width * 2;
-    if (b->image->stride == b->image->width) {
-        if (fread(b->image->buffer, 1, b->video_frame_size, b->video_file) != b->video_frame_size) {
+static bool boxart_video_seek(component_boxart_t *b, uint32_t offset) {
+    if (b->video_fil) {
+        FIL *fil = (FIL *)b->video_fil;
+        return f_tell(fil) == offset || f_lseek(fil, offset) == FR_OK;
+    }
+    return fseek(b->video_file, offset, SEEK_SET) == 0;
+}
+
+/*
+ * Reads straight into the texture. With FatFs the whole sectors go from the SD card to RDRAM
+ * by DMA (one request per 8 KiB); the CPU never copies them, which matters because the
+ * texture lives in uncached memory, where CPU writes are slow.
+ */
+static bool boxart_video_read(component_boxart_t *b, void *dst, uint32_t size) {
+    if (b->video_fil) {
+        UINT br = 0;
+        return f_read((FIL *)b->video_fil, dst, size, &br) == FR_OK && br == size;
+    }
+    return fread(dst, 1, size, b->video_file) == size;
+}
+
+/* Reads bytes [done, done + size) of the current frame into the surface. */
+static bool boxart_video_read_part(component_boxart_t *b, surface_t *s, uint32_t done, uint32_t size) {
+    uint32_t row_size = s->width * 2;
+    if (s->stride == row_size) {
+        return boxart_video_read(b, (uint8_t *)s->buffer + done, size);
+    }
+    while (size > 0) {
+        uint32_t y = done / row_size;
+        uint32_t x = done % row_size;
+        uint32_t n = row_size - x;
+        if (n > size) {
+            n = size;
+        }
+        if (!boxart_video_read(b, (uint8_t *)s->buffer + (y * s->stride) + x, n)) {
             return false;
         }
-    } else {
-        for (int y = 0; y < b->image->height; y++) {
-            uint16_t *row = b->image->buffer + (y * b->image->stride);
-            if (fread(row, 1, row_size, b->video_file) != row_size) {
-                return false;
-            }
-        }
+        done += n;
+        size -= n;
     }
-
-    b->video_current_frame++;
     return true;
 }
 
+/* Reads a whole frame into the visible image at once (first frame, or without a second buffer). */
 static bool boxart_video_seek_frame(component_boxart_t *b, uint32_t frame) {
-    if (!b || !b->video_file || frame >= b->video_frame_count) {
+    if (!b || !b->video_file || !b->image || !b->image->buffer || frame >= b->video_frame_count) {
         return false;
     }
-
-    uint32_t offset = BOXART_VIDEO_HEADER_SIZE + (frame * b->video_frame_size);
-    if (fseek(b->video_file, offset, SEEK_SET) != 0) {
+    if (!boxart_video_seek(b, boxart_video_frame_offset(b, frame)) ||
+        !boxart_video_read_part(b, b->image, 0, b->video_frame_size)) {
         return false;
     }
-
-    b->video_current_frame = frame;
-    if (!boxart_video_read_frame(b)) {
-        return false;
-    }
-
+    b->video_current_frame = frame + 1;
     b->video_displayed_frame = frame;
     return true;
 }
@@ -105,8 +131,61 @@ static void boxart_video_update(component_boxart_t *b) {
         target_frame = b->video_frame_count - 1;
     }
 
-    if (target_frame != b->video_displayed_frame) {
-        boxart_video_seek_frame(b, target_frame);
+    if (!b->video_back) {
+        if (target_frame != b->video_displayed_frame) {
+            boxart_video_seek_frame(b, target_frame);
+        }
+        return;
+    }
+
+    if (!b->video_loading) {
+        if (target_frame == b->video_displayed_frame) {
+            return;
+        }
+        if (!boxart_video_seek(b, boxart_video_frame_offset(b, target_frame))) {
+            return;
+        }
+        b->video_loading = true;
+        b->video_loading_frame = target_frame;
+        b->video_loaded_bytes = 0;
+    }
+
+    /*
+     * Read pieces of the next frame into the hidden buffer until this menu frame's time is used up.
+     * On the game details screen the whole frame is read at once: there the video matters more
+     * than how fast the (mostly static) screen redraws.
+     */
+    uint64_t start = timer_ticks();
+    uint64_t budget = (uint64_t)TICKS_PER_SECOND * BOXART_VIDEO_READ_BUDGET_US / 1000000;
+    if (b->video_full_frames) {
+        budget = UINT64_MAX;
+    }
+    do {
+        uint32_t position = boxart_video_frame_offset(b, b->video_loading_frame) + b->video_loaded_bytes;
+        /* The first piece ends on a sector boundary, so the following ones are whole sectors. */
+        uint32_t n = BOXART_VIDEO_CHUNK_SIZE - (position % 512);
+        if (n > b->video_frame_size - b->video_loaded_bytes) {
+            n = b->video_frame_size - b->video_loaded_bytes;
+        }
+        if (!boxart_video_read_part(b, b->video_back, b->video_loaded_bytes, n)) {
+            b->video_loading = false;
+            return;
+        }
+        b->video_loaded_bytes += n;
+    } while (b->video_loaded_bytes < b->video_frame_size && (timer_ticks() - start) < budget);
+
+    if (b->video_loaded_bytes == b->video_frame_size) {
+        surface_t *shown = b->image;
+        b->image = b->video_back;
+        b->video_back = shown;
+        b->video_displayed_frame = b->video_loading_frame;
+        b->video_current_frame = b->video_loading_frame + 1;
+        b->video_loading = false;
+        /*
+         * The old image may still be in use by the RDP for the screen being drawn now, so it is
+         * only written again from the next update on. By then the menu has got a free display
+         * buffer, which (with two display buffers) means every screen before this one is done.
+         */
     }
 }
 
@@ -126,7 +205,7 @@ static void boxart_audio_start(component_boxart_t *b, char *path) {
     b->audio_loaded = true;
 }
 
-static component_boxart_t *boxart_video_start(char *path) {
+static component_boxart_t *boxart_video_start(char *path, bool full_frames) {
     FILE *f = fopen(path, "rb");
     if (!f) {
         return NULL;
@@ -181,12 +260,31 @@ static component_boxart_t *boxart_video_start(char *path) {
     b->video_frame_ticks = TICKS_PER_SECOND / fps;
     b->video_start_ticks = timer_ticks();
     b->video_loop = loop;
+    b->video_full_frames = full_frames;
 
-    if (!boxart_video_read_frame(b)) {
+    /* Frames are read with FatFs directly; stdio stays as a fallback. */
+    FIL *fil = malloc(sizeof(FIL));
+    if (fil && f_open(fil, strip_fs_prefix(path), FA_READ) == FR_OK) {
+        b->video_fil = fil;
+    } else {
+        free(fil);
+    }
+
+    /* Second buffer: the next frame loads into it a piece at a time. Without it, frames load at once. */
+    surface_t *back = calloc(1, sizeof(surface_t));
+    if (back) {
+        *back = surface_alloc(FMT_RGBA16, width, height);
+        if (back->buffer) {
+            b->video_back = back;
+        } else {
+            free(back);
+        }
+    }
+
+    if (!boxart_video_seek_frame(b, 0)) {
         ui_components_boxart_free(b);
         return NULL;
     }
-    b->video_displayed_frame = 0;
 
     return b;
 }
@@ -217,7 +315,14 @@ static void png_decoder_callback(png_err_t err, surface_t *decoded_image, void *
  * @param current_image_view The current image view type (front, back, etc.).
  * @return Pointer to the initialized boxart component, or NULL on failure.
  */
+static component_boxart_t *boxart_init_common(const char *storage_prefix, const char *game_code, const char *rom_title, file_image_type_t current_image_view, bool play_audio, bool small_video);
+
+/* Used by the file browser: its preview is small, so it prefers the 160x120 video when there is one. */
 component_boxart_t *ui_components_boxart_init_ex(const char *storage_prefix, const char *game_code, const char *rom_title, file_image_type_t current_image_view, bool play_audio) {
+    return boxart_init_common(storage_prefix, game_code, rom_title, current_image_view, play_audio, true);
+}
+
+static component_boxart_t *boxart_init_common(const char *storage_prefix, const char *game_code, const char *rom_title, file_image_type_t current_image_view, bool play_audio, bool small_video) {
     component_boxart_t *b;
     char boxart_path[32];
 
@@ -267,10 +372,16 @@ component_boxart_t *ui_components_boxart_init_ex(const char *storage_prefix, con
         const char *base_filename = metadata_image_base_filename(current_image_view);
 
         if (current_image_view == IMAGE_BOXART_VIDEO) {
-            snprintf(media_filename, sizeof(media_filename), "%s.bmv", base_filename);
+            /* A quarter of the data per frame: the small video keeps the browser preview fluid. */
+            snprintf(media_filename, sizeof(media_filename), "%s" BOXART_VIDEO_SMALL_SUFFIX ".bmv", base_filename);
             path_push(path, media_filename);
+            if (!small_video || !file_exists(path_get(path))) {
+                path_pop(path);
+                snprintf(media_filename, sizeof(media_filename), "%s.bmv", base_filename);
+                path_push(path, media_filename);
+            }
             if (file_exists(path_get(path))) {
-                component_boxart_t *video = boxart_video_start(path_get(path));
+                component_boxart_t *video = boxart_video_start(path_get(path), !small_video);
                 if (video) {
                     if (play_audio) {
                         path_pop(path);
@@ -350,7 +461,7 @@ component_boxart_t *ui_components_boxart_init_ex(const char *storage_prefix, con
 }
 
 component_boxart_t *ui_components_boxart_init(const char *storage_prefix, const char *game_code, const char *rom_title, file_image_type_t current_image_view) {
-    return ui_components_boxart_init_ex(storage_prefix, game_code, rom_title, current_image_view, true);
+    return boxart_init_common(storage_prefix, game_code, rom_title, current_image_view, true, false);
 }
 
 /**
@@ -363,8 +474,16 @@ void ui_components_boxart_free(component_boxart_t *b) {
         if (b->loading) {
             png_decoder_abort();
         }
+        if (b->video_fil) {
+            f_close((FIL *)b->video_fil);
+            free(b->video_fil);
+        }
         if (b->video_file) {
             fclose(b->video_file);
+        }
+        if (b->video_back) {
+            surface_free(b->video_back);
+            free(b->video_back);
         }
         if (b->audio_loaded) {
             mixer_ch_stop(SOUND_BOXART_AUDIO_CHANNEL);
@@ -391,6 +510,26 @@ void ui_components_boxart_draw(component_boxart_t *b) {
     if (b && b->image && b->image->width <= BOXART_VIDEO_WIDTH_MAX && b->image->height <= BOXART_VIDEO_HEIGHT_MAX) {
         if (b->video_file) {
             boxart_video_update(b);
+        }
+
+        /* On the details screen, a video of 160x120 or less is scaled up to fill the video area. */
+        if (b->video_file && b->video_full_frames &&
+            b->image->width * 2 <= BOXART_VIDEO_WIDTH_MAX && b->image->height * 2 <= BOXART_VIDEO_HEIGHT_MAX) {
+            float scale_x = BOXART_VIDEO_WIDTH_MAX / (float)b->image->width;
+            float scale_y = BOXART_VIDEO_HEIGHT_MAX / (float)b->image->height;
+            float scale = scale_x < scale_y ? scale_x : scale_y;
+            int draw_x = BOXART_VIDEO_X + (BOXART_VIDEO_WIDTH_MAX - (int)(b->image->width * scale)) / 2;
+            int draw_y = BOXART_VIDEO_Y + (BOXART_VIDEO_HEIGHT_MAX - (int)(b->image->height * scale)) / 2;
+            rdpq_mode_push();
+                rdpq_set_mode_standard();
+                rdpq_mode_filter(FILTER_BILINEAR);
+                rdpq_tex_blit(b->image, draw_x, draw_y, &(rdpq_blitparms_t) {
+                    .scale_x = scale,
+                    .scale_y = scale,
+                    .filtering = true, /* overlaps the texture strips, so bilinear has no seams */
+                });
+            rdpq_mode_pop();
+            return;
         }
 
         rdpq_mode_push();

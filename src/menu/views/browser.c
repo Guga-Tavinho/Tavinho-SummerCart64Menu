@@ -69,8 +69,6 @@ static char *browser_boxart_pending_name = NULL;
 static uint64_t browser_boxart_pending_ticks = 0;
 
 #define BROWSER_BOXART_LOAD_DELAY_TICKS (TICKS_PER_SECOND * 3 / 10)
-#define INSTAGRAM_BANNER_WIDTH 310
-#define INSTAGRAM_BANNER_HEIGHT 22
 
 static void browser_boxart_loaded_free(void) {
     ui_components_boxart_free(browser_boxart);
@@ -169,29 +167,6 @@ static void browser_boxart_update(menu_t *menu) {
     }
 
     path_free(rom_path);
-}
-
-static void draw_instagram_banner(void) {
-    int x0 = VISIBLE_AREA_X1 - INSTAGRAM_BANNER_WIDTH - 16;
-    int y0 = LAYOUT_ACTIONS_SEPARATOR_Y - INSTAGRAM_BANNER_HEIGHT - 8;
-    int x1 = x0 + INSTAGRAM_BANNER_WIDTH;
-    int y1 = y0 + INSTAGRAM_BANNER_HEIGHT;
-
-    ui_components_box_draw(x0, y0, x1, y1, RGBA32(0x00, 0x00, 0x00, 0xCC));
-
-    rdpq_text_print(
-        &(rdpq_textparms_t) {
-            .style_id = STL_YELLOW,
-            .width = INSTAGRAM_BANNER_WIDTH,
-            .height = INSTAGRAM_BANNER_HEIGHT,
-            .align = ALIGN_CENTER,
-            .valign = VALIGN_CENTER,
-        },
-        FNT_DEFAULT,
-        x0,
-        y0 + 1,
-        "Siga no instagram: @tavinho.games"
-    );
 }
 
 // static bool file_is_fat_hidden (const char *full_path) {
@@ -747,8 +722,6 @@ static void draw (menu_t *menu, surface_t *d) {
             110
         );
     }
-
-    draw_instagram_banner();
 
     const char *action = NULL;
 
