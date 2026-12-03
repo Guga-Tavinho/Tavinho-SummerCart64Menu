@@ -1,0 +1,7 @@
+Lucha en 3D con creación de personajes y muchos estilos de combate.
+
+Género: Lucha
+Empresa: Konami
+Lanzamiento: 1998-03 (Japón)
+Clasificación ESRB (EE. UU.): T
+Código de la ROM: NGAJ

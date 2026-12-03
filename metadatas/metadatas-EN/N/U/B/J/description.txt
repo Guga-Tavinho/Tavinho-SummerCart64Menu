@@ -1,0 +1,6 @@
+Turn-based battles with super-deformed heroes and monsters from the Ultraman series.
+
+Genre: RPG
+Company: Bandai
+Release: 1999-07 (Japan)
+ROM code: NUBJ

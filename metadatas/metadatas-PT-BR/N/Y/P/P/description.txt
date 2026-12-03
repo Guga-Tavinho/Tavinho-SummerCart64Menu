@@ -1,0 +1,8 @@
+O entregador de jornais pedala pelo bairro em 3D evitando obstáculos.
+
+Gênero: Ação
+Desenvolvimento: High Voltage Software
+Publicação: Midway
+Lançamento: 2000-03 (Europa)
+Classificação ESRB (EUA): E
+Código da ROM: NYPP

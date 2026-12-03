@@ -1,0 +1,8 @@
+Cassino com blackjack, pôquer, roleta, dados, caça-níqueis e outros jogos.
+
+Gênero: Cassino
+Desenvolvimento: Westwood Studios
+Publicação: Electronic Arts
+Lançamento: 1998-12-01 (EUA)
+Classificação ESRB (EUA): KA
+Código da ROM: NGNE

@@ -1,0 +1,7 @@
+Soccer with the 1999 J.League clubs and Japanese commentary.
+
+Genre: Sports
+Company: Konami
+Release: 1999-07 (Japan)
+ESRB rating (USA): E
+ROM code: NPSJ

@@ -1,0 +1,8 @@
+Bowling with fun characters and games for up to four players.
+
+Genre: Sports
+Developer: Athena
+Publisher: UFO Interactive
+Release: 1999-03 (Japan)
+ESRB rating (USA): E
+ROM code: NBWJ

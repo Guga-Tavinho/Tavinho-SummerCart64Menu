@@ -1,0 +1,8 @@
+Tiro em primeira pessoa focado em multijogador, com armas de Turok e personagens da série.
+
+Gênero: Tiro em primeira pessoa
+Desenvolvimento: Acclaim Studios Austin
+Publicação: Acclaim
+Lançamento: 1999-10-31 (EUA)
+Classificação ESRB (EUA): M
+Código da ROM: NRWE

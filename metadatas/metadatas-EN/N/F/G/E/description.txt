@@ -1,0 +1,8 @@
+Points-based 3D fighting: win by knockout, ring-out or special moves.
+
+Genre: Fighting
+Developer: Opus
+Publisher: SouthPeak Interactive
+Release: 2000-07-14 (USA)
+ESRB rating (USA): T
+ROM code: NFGE

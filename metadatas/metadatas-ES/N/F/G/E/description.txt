@@ -1,0 +1,8 @@
+Lucha en 3D por puntos: gana por KO, fuera del ring o golpes especiales.
+
+Género: Lucha
+Desarrollo: Opus
+Distribución: SouthPeak Interactive
+Lanzamiento: 2000-07-14 (EE. UU.)
+Clasificación ESRB (EE. UU.): T
+Código de la ROM: NFGE

@@ -1,0 +1,8 @@
+Tetris with Mickey and friends, magical pieces and two-player duels.
+
+Genre: Puzzle
+Developer: Capcom
+Publisher: Activision
+Release: 1998-11 (Japan)
+ESRB rating (USA): E
+ROM code: NMTJ

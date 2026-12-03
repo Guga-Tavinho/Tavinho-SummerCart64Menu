@@ -1,0 +1,8 @@
+Multiplayer-focused first-person shooter with Turok weapons and characters from the series.
+
+Genre: First-person shooter
+Developer: Acclaim Studios Austin
+Publisher: Acclaim
+Release: 1999-12 (Europe)
+ESRB rating (USA): M
+ROM code: NRWX

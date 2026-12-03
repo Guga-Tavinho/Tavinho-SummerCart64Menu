@@ -1,0 +1,8 @@
+Lucha 2D con personajes que parecen dibujos de cera cobrando vida.
+
+Género: Lucha
+Desarrollo: Konami Computer Entertainment Kobe
+Distribución: Konami
+Lanzamiento: 1998-07 (Japón)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NKRJ

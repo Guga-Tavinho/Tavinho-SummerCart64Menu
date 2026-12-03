@@ -1,0 +1,6 @@
+Pachinko simulator with real Japanese machines from the Heiwa brand.
+
+Genre: Casino
+Company: Amtex
+Release: 1997-11 (Japan)
+ROM code: NHPJ

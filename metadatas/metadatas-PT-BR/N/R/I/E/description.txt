@@ -1,0 +1,8 @@
+Tetris com quadrados de ouro e prata formados por peças, construindo maravilhas do mundo.
+
+Gênero: Quebra-cabeça
+Desenvolvimento: H2O Interactive
+Publicação: Nintendo
+Lançamento: 1999-07-31 (EUA)
+Classificação ESRB (EUA): E
+Código da ROM: NRIE

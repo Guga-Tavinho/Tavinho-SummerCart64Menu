@@ -1,0 +1,7 @@
+Hockey sobre hielo de la NHL con equipos reales, peleas y hasta cuatro jugadores.
+
+Género: Deportes
+Empresa: Konami
+Lanzamiento: 1999-04-05 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NHOE

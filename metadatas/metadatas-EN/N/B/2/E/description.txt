@@ -1,0 +1,7 @@
+Basketball with NBA teams and players, seasons, playoffs and up to four players.
+
+Genre: Sports
+Company: Konami
+Release: 1999-04-07 (USA)
+ESRB rating (USA): E
+ROM code: NB2E

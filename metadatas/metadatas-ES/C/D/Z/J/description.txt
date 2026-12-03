@@ -1,0 +1,6 @@
+Editor de matamarcianos: crea las fases, enemigos y música de tu propio shooter en 3D.
+
+Género: Matamarcianos
+Empresa: Athena
+Lanzamiento: 1998-06 (Japón)
+Código de la ROM: CDZJ

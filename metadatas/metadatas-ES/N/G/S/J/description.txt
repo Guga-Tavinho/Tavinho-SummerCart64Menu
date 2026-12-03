@@ -1,0 +1,6 @@
+Simulación de cuadra: cría y entrena caballos de carreras para ganar pruebas G1.
+
+Género: Simulación
+Empresa: Konami
+Lanzamiento: 1999-04 (Japón)
+Código de la ROM: NGSJ

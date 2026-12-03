@@ -1,0 +1,8 @@
+NBA basketball with a simulation mode and a dunk-filled two-on-two Jam mode.
+
+Genre: Sports
+Developer: Acclaim Studios Austin
+Publisher: Acclaim
+Release: 2000-01 (Europe)
+ESRB rating (USA): E
+ROM code: NJAP

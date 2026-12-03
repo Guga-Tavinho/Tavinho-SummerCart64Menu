@@ -1,0 +1,8 @@
+Bomberman in a 3D platform adventure to rescue Princess Millian.
+
+Genre: Platformer
+Developer: Hudson Soft
+Publisher: Nintendo
+Release: 1998-10 (Europe)
+ESRB rating (USA): E
+ROM code: NBDP

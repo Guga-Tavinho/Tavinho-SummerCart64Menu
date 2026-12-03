@@ -1,0 +1,6 @@
+Simulador de mahjong com adversários e estatísticas para treinar.
+
+Gênero: Tabuleiro e cartas
+Empresa: Video System
+Lançamento: 1997-07 (Japão)
+Código da ROM: NMAJ

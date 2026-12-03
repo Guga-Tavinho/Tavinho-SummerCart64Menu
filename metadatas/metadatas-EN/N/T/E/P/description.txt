@@ -1,0 +1,8 @@
+Snowboarding with tricks and mountain races, with realistic physics.
+
+Genre: Sports
+Developer: Nintendo EAD
+Publisher: Nintendo
+Release: 1998-10 (Europe)
+ESRB rating (USA): E
+ROM code: NTEP

@@ -1,0 +1,6 @@
+Mahjong simulator with opponents and stats for practice.
+
+Genre: Board and card
+Company: Video System
+Release: 1997-07 (Japan)
+ROM code: NMAJ

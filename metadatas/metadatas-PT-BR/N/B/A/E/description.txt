@@ -1,0 +1,7 @@
+Basquete da NBA com movimentos fluidos, temporada e partidas para até quatro jogadores.
+
+Gênero: Esporte
+Empresa: Konami
+Lançamento: 1998-02-10 (EUA)
+Classificação ESRB (EUA): E
+Código da ROM: NBAE

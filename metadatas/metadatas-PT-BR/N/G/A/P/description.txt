@@ -1,0 +1,7 @@
+Luta em 3D com criação de personagens e muitos estilos de combate.
+
+Gênero: Luta
+Empresa: Konami
+Lançamento: 1998-09 (Europa)
+Classificação ESRB (EUA): T
+Código da ROM: NGAP

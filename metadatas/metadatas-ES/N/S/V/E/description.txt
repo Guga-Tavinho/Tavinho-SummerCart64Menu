@@ -1,0 +1,8 @@
+Controla animales robóticos para reparar una estación espacial llena de criaturas.
+
+Género: Plataformas
+Desarrollo: DMA Design
+Distribución: Take-Two Interactive
+Lanzamiento: 1998-10-21 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NSVE

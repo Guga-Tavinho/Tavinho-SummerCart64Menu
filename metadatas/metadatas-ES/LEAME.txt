@@ -1,0 +1,12 @@
+Metadatos de 391 juegos de Nintendo 64 (810 versiones de ROM: americanas, europeas, japonesas y otras), en español.
+
+Cómo usarlos: copie las carpetas de aquí en menu\metadata de la tarjeta SD. Ejemplo: N\K\T\E\metadata.ini va a F:\menu\metadata\N\K\T\E\metadata.ini.
+Si un juego ya tiene metadata.ini o description.txt en la tarjeta, ese archivo se reemplazará. Las portadas y los vídeos de la misma carpeta no se tocan.
+
+Cada carpeta tiene:
+- metadata.ini: nombre, autor (desarrolladora | distribuidora), fecha de lanzamiento de esa versión, clasificación por edad (de la ESRB) y descripción corta (hasta 120 caracteres, aparece en la pantalla del juego).
+- description.txt: la descripción y una ficha con género, empresas, lanzamiento, ESRB y código de la ROM.
+
+Cuando no se conoce el día o el mes de lanzamiento, la fecha lleva solo el año y el mes (AAAA-MM) o solo el año (AAAA).
+
+Fuentes: códigos de las ROMs, fechas, empresas y clasificaciones ESRB de libretro-database y n64-tools/n64-flashcart-menu-metadata, contrastados entre sí. Las descripciones se escribieron para este proyecto.

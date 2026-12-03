@@ -1,0 +1,8 @@
+Pilota un helicóptero de ataque en misiones para detener a un terrorista con un arma nuclear.
+
+Género: Disparos
+Desarrollo: Pacific Coast Power & Light
+Distribución: THQ
+Lanzamiento: 1999-12-02 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NCEE

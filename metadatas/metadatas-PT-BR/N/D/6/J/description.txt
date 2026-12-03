@@ -1,0 +1,6 @@
+Simulador de trem: conduza composições japonesas respeitando horários e paradas.
+
+Gênero: Simulação
+Empresa: Taito
+Lançamento: 1999-07 (Japão)
+Código da ROM: ND6J

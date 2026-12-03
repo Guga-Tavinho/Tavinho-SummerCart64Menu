@@ -1,0 +1,7 @@
+Baloncesto de la NBA con plantillas de 1999-2000 y partidos para hasta cuatro jugadores.
+
+Género: Deportes
+Empresa: Konami
+Lanzamiento: 2000-05 (Europa)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NWZP

@@ -1,0 +1,8 @@
+Baloncesto con los equipos y estrellas de la NBA de 1998-99, temporada completa y playoffs.
+
+Género: Deportes
+Desarrollo: NuFX
+Distribución: EA Sports
+Lanzamiento: 1998-11-04 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: N9BE

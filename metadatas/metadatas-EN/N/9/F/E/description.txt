@@ -1,0 +1,8 @@
+Soccer with leagues and clubs from around the world, plus national teams and custom cups.
+
+Genre: Sports
+Developer: EA Canada
+Publisher: EA Sports
+Release: 1998-11-30 (USA)
+ESRB rating (USA): E
+ROM code: N9FE

@@ -1,0 +1,6 @@
+3D mahjong with several opponents and Japanese rules.
+
+Genre: Board and card
+Company: Koei
+Release: 1997-04 (Japan)
+ROM code: NMJJ

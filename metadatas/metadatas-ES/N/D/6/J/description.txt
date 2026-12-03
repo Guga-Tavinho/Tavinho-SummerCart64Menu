@@ -1,0 +1,6 @@
+Simulador de tren: conduce trenes japoneses respetando horarios y paradas.
+
+Género: Simulación
+Empresa: Taito
+Lanzamiento: 1999-07 (Japón)
+Código de la ROM: ND6J

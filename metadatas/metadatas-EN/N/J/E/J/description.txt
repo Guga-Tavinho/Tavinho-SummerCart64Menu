@@ -1,0 +1,7 @@
+Soccer with the 1997 J.League clubs.
+
+Genre: Sports
+Company: Hudson Soft
+Release: 1997-10 (Japan)
+ESRB rating (USA): E
+ROM code: NJEJ

@@ -1,0 +1,8 @@
+The Space Invaders classic in 3D, with new bosses, weapons and a two-player mode.
+
+Genre: Shoot 'em up
+Developer: Z-Axis
+Publisher: Activision
+Release: 1999-11-30 (USA)
+ESRB rating (USA): E
+ROM code: NIVE

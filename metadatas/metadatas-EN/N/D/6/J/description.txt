@@ -1,0 +1,6 @@
+Train simulator: drive Japanese trains while keeping to timetables and stops.
+
+Genre: Simulation
+Company: Taito
+Release: 1999-07 (Japan)
+ROM code: ND6J

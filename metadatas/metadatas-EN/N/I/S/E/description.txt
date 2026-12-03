@@ -1,0 +1,7 @@
+Soccer with national teams from around the world, commentary and games for up to four players.
+
+Genre: Sports
+Company: Konami
+Release: 2000-08-03 (USA)
+ESRB rating (USA): E
+ROM code: NISE

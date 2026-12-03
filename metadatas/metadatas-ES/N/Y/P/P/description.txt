@@ -1,0 +1,8 @@
+El repartidor de periódicos pedalea por un barrio en 3D esquivando obstáculos.
+
+Género: Acción
+Desarrollo: High Voltage Software
+Distribución: Midway
+Lanzamiento: 2000-03 (Europa)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NYPP

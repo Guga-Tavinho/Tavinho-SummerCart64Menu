@@ -1,0 +1,7 @@
+Béisbol de la MLB con entrenamiento, temporada completa y modo escenario para remontar partidos.
+
+Género: Deportes
+Empresa: Konami
+Lanzamiento: 1999-04-14 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NBOE

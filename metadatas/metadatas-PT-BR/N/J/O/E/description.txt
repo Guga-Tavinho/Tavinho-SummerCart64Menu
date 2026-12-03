@@ -1,0 +1,7 @@
+O programa de perguntas Jeopardy!: escolha categorias e responda em forma de pergunta.
+
+Gênero: Perguntas e respostas
+Empresa: GameTek
+Lançamento: 1998-02-25 (EUA)
+Classificação ESRB (EUA): E
+Código da ROM: NJOE

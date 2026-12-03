@@ -1,0 +1,8 @@
+The paperboy rides through a 3D neighborhood dodging obstacles.
+
+Genre: Action
+Developer: High Voltage Software
+Publisher: Midway
+Release: 2000-03 (Europe)
+ESRB rating (USA): E
+ROM code: NYPP

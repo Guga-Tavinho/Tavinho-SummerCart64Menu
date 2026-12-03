@@ -1,0 +1,8 @@
+El clásico juego de mesa Monopoly en 3D, para hasta cuatro jugadores.
+
+Género: Tablero y cartas
+Desarrollo: Mind's Eye Productions
+Distribución: Hasbro Interactive
+Lanzamiento: 1999-12-18 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NMOE

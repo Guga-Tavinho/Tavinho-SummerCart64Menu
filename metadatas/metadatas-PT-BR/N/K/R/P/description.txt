@@ -1,0 +1,8 @@
+Luta 2D com personagens que parecem desenhos de giz de cera ganhando vida.
+
+Gênero: Luta
+Desenvolvimento: Konami Computer Entertainment Kobe
+Publicação: Konami
+Lançamento: 1998-12 (Europa)
+Classificação ESRB (EUA): E
+Código da ROM: NKRP

@@ -1,0 +1,6 @@
+Gerencie e comande um clube da J.League com táticas e estratégia.
+
+Gênero: Esporte
+Empresa: ASCII
+Lançamento: 1999-01 (Japão)
+Código da ROM: NSJJ

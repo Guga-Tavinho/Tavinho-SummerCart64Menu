@@ -1,0 +1,6 @@
+Detective board game: solve cases and follow clues with up to four players.
+
+Genre: Board and card
+Company: Imagineer
+Release: 1998-10 (Japan)
+ROM code: N64J

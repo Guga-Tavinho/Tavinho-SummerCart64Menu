@@ -1,0 +1,6 @@
+Stable simulation: breed and train racehorses to win G1 races.
+
+Genre: Simulation
+Company: Konami
+Release: 1999-04 (Japan)
+ROM code: NGSJ

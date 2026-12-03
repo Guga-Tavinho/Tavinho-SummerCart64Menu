@@ -1,0 +1,8 @@
+WCW wrestling set entirely backstage, with objects and breakable surroundings.
+
+Genre: Wrestling
+Developer: Kodiak Interactive
+Publisher: Electronic Arts
+Release: 2000-12-12 (USA)
+ESRB rating (USA): T
+ROM code: NWVE

@@ -1,0 +1,8 @@
+Hóquei no gelo da NHL com gestão do time, temporada completa e até quatro jogadores.
+
+Gênero: Esporte
+Desenvolvimento: Iguana West
+Publicação: Acclaim
+Lançamento: 1998-11-27 (EUA)
+Classificação ESRB (EUA): E
+Código da ROM: NH9E

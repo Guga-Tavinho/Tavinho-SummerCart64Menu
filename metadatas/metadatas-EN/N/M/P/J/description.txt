@@ -1,0 +1,6 @@
+Mario-themed photo editor: use pictures from SmartMedia cards and make collages.
+
+Genre: Simulation
+Company: Tokyo Electron
+Release: 1998-12 (Japan)
+ROM code: NMPJ

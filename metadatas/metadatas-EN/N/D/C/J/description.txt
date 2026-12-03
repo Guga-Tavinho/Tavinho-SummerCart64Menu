@@ -1,0 +1,6 @@
+RPG-style adventure with super-deformed characters and Flying Dragon combat.
+
+Genre: RPG
+Company: Culture Brain
+Release: 1999-01 (Japan)
+ROM code: NDCJ

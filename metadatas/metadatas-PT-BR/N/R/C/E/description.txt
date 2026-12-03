@@ -1,0 +1,8 @@
+Corridas arcade com carros que você compra e melhora, clima variável e até quatro jogadores.
+
+Gênero: Corrida
+Desenvolvimento: Snowblind Studios
+Publicação: Kemco
+Lançamento: 1998-11-23 (EUA)
+Classificação ESRB (EUA): E
+Código da ROM: NRCE

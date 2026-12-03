@@ -1,0 +1,8 @@
+Dispare bolhas coloridas e junte três da mesma cor para estourá-las antes que desçam.
+
+Gênero: Quebra-cabeça
+Desenvolvimento: Taito
+Publicação: Acclaim
+Lançamento: 1999-03 (Japão)
+Classificação ESRB (EUA): E
+Código da ROM: NPBJ

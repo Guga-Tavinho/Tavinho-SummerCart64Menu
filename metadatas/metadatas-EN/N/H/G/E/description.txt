@@ -1,0 +1,8 @@
+Formula One with the official teams and circuits of the 1996 season and technical setup.
+
+Genre: Racing
+Developer: Human Entertainment
+Publisher: Ubisoft
+Release: 1997-09-30 (USA)
+ESRB rating (USA): KA
+ROM code: NHGE

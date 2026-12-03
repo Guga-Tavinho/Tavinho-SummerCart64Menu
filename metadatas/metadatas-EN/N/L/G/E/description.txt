@@ -1,0 +1,8 @@
+Build LEGO cars and drivers brick by brick and race the champions.
+
+Genre: Racing
+Developer: High Voltage Software
+Publisher: LEGO Media
+Release: 1999-10-31 (USA)
+ESRB rating (USA): E
+ROM code: NLGE

@@ -1,0 +1,8 @@
+Hockey sobre hielo de la NHL con gestión del equipo, temporada completa y hasta cuatro jugadores.
+
+Género: Deportes
+Desarrollo: Iguana West
+Distribución: Acclaim
+Lanzamiento: 1998-12 (Europa)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NH9P

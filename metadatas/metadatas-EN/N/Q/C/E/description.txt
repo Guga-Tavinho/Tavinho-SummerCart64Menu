@@ -1,0 +1,8 @@
+NFL football with 2000 rosters, full seasons and up to four players.
+
+Genre: Sports
+Developer: High Voltage Software
+Publisher: Acclaim
+Release: 2000-08-23 (USA)
+ESRB rating (USA): E
+ROM code: NQCE

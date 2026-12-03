@@ -1,0 +1,8 @@
+First-person shooter against giant alien insects, with two-player co-op.
+
+Genre: First-person shooter
+Developer: Acclaim Studios London
+Publisher: Acclaim
+Release: 1999-12 (Europe)
+ESRB rating (USA): T
+ROM code: NARP

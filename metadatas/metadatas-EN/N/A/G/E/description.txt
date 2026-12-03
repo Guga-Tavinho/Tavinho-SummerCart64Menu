@@ -1,0 +1,8 @@
+Racing low-flying hovercraft around futuristic circuits.
+
+Genre: Racing
+Developer: Locomotive
+Publisher: ASCII
+Release: 1998-04-30 (USA)
+ESRB rating (USA): E
+ROM code: NAGE

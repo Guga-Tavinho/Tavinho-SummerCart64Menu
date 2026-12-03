@@ -1,0 +1,6 @@
+Japanese pro mahjong with full rules and strong opponents.
+
+Genre: Board and card
+Company: Athena
+Release: 1997-11 (Japan)
+ROM code: NKMJ

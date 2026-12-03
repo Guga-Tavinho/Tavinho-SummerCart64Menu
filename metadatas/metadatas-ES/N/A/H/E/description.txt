@@ -1,0 +1,8 @@
+Versión moderna del clásico Asteroids: destruye rocas espaciales y naves enemigas.
+
+Género: Matamarcianos
+Desarrollo: Syrox Developments
+Distribución: Crave
+Lanzamiento: 1999-12-14 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NAHE

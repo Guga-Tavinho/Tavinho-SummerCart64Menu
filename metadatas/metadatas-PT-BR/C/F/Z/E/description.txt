@@ -1,0 +1,8 @@
+Corridas futuristas a 60 quadros por segundo contra 29 rivais em pistas com loopings e tubos.
+
+Gênero: Corrida
+Desenvolvimento: Nintendo EAD
+Publicação: Nintendo
+Lançamento: 1998-10-26 (EUA)
+Classificação ESRB (EUA): E
+Código da ROM: CFZE

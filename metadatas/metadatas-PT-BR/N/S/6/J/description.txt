@@ -1,0 +1,7 @@
+Nave de tiro vertical clássica da série Star Soldier, com gráficos 3D.
+
+Gênero: Nave (shoot 'em up)
+Empresa: Hudson Soft
+Lançamento: 1998-07 (Japão)
+Classificação ESRB (EUA): E
+Código da ROM: NS6J

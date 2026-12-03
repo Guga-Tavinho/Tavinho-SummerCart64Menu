@@ -1,0 +1,6 @@
+Board game with Goemon and friends, special cards and matches for up to four.
+
+Genre: Board and card
+Company: Konami
+Release: 1999-12 (Japan)
+ROM code: NGPJ

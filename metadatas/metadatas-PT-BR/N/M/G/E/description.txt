@@ -1,0 +1,7 @@
+Fórmula 1 com simulação detalhada, ajustes do carro e circuitos de todo o mundo.
+
+Gênero: Corrida
+Empresa: Ubisoft
+Lançamento: 1999-09-02 (EUA)
+Classificação ESRB (EUA): E
+Código da ROM: NMGE

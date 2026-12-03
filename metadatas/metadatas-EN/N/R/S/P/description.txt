@@ -1,0 +1,8 @@
+Luke Skywalker leads Rogue Squadron in missions with X-wings and other rebel craft.
+
+Genre: Shooter
+Developer: Factor 5
+Publisher: LucasArts
+Release: 1999-01 (Europe)
+ESRB rating (USA): T
+ROM code: NRSP

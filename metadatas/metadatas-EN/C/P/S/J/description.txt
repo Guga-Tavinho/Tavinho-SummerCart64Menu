@@ -1,0 +1,7 @@
+3D Pokémon battles; with the Transfer Pak you can use the monsters from the Game Boy games.
+
+Genre: Strategy
+Developer: HAL Laboratory
+Publisher: Nintendo
+Release: 1998-08 (Japan)
+ROM code: CPSJ

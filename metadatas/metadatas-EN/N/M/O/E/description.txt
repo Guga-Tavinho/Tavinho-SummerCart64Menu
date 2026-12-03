@@ -1,0 +1,8 @@
+The classic Monopoly board game in 3D, for up to four players.
+
+Genre: Board and card
+Developer: Mind's Eye Productions
+Publisher: Hasbro Interactive
+Release: 1999-12-18 (USA)
+ESRB rating (USA): E
+ROM code: NMOE

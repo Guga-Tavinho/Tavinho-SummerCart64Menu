@@ -1,0 +1,8 @@
+Fútbol americano arcade de la NFL con los equipos de 2001 y jugadas exageradas.
+
+Género: Deportes
+Desarrollo: Point of View
+Distribución: Midway
+Lanzamiento: 2001-11-28 (EE. UU.)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NSZE

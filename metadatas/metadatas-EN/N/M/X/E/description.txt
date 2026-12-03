@@ -1,0 +1,8 @@
+Motocross and supercross with stunts, a track editor and the classic Excitebike.
+
+Genre: Racing
+Developer: Left Field Productions
+Publisher: Nintendo
+Release: 2000-04-30 (USA)
+ESRB rating (USA): E
+ROM code: NMXE

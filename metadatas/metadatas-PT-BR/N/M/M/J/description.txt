@@ -1,0 +1,6 @@
+Mahjong com adversários controlados pelo console e regras japonesas.
+
+Gênero: Tabuleiro e cartas
+Empresa: Konami
+Lançamento: 1996-12 (Japão)
+Código da ROM: NMMJ

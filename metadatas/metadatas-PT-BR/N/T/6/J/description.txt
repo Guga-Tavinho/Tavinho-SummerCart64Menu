@@ -1,0 +1,7 @@
+Tetris com modos novos, incluindo um modo que usa um sensor de batimentos cardíacos.
+
+Gênero: Quebra-cabeça
+Desenvolvimento: Amtex
+Publicação: Seta
+Lançamento: 1998-11 (Japão)
+Código da ROM: NT6J

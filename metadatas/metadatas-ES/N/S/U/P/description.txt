@@ -1,0 +1,8 @@
+Rocket, un robot sobre ruedas, recupera las piezas de un parque de atracciones con física realista.
+
+Género: Plataformas
+Desarrollo: Sucker Punch Productions
+Distribución: Ubisoft
+Lanzamiento: 1999-12 (Europa)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NSUP

@@ -1,0 +1,7 @@
+NBA basketball with 1999-2000 rosters and games for up to four players.
+
+Genre: Sports
+Company: Konami
+Release: 2000-05 (Europe)
+ESRB rating (USA): E
+ROM code: NWZP

@@ -1,0 +1,7 @@
+Futebol americano arcade, sete contra sete, com faltas liberadas e jogadas exageradas.
+
+Gênero: Esporte
+Empresa: Midway
+Lançamento: 1999-07-31 (EUA)
+Classificação ESRB (EUA): E
+Código da ROM: NBIE

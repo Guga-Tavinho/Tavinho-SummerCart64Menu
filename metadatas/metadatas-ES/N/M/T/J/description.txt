@@ -1,0 +1,8 @@
+Tetris con Mickey y sus amigos, piezas mágicas y duelos para dos jugadores.
+
+Género: Puzle
+Desarrollo: Capcom
+Distribución: Activision
+Lanzamiento: 1998-11 (Japón)
+Clasificación ESRB (EE. UU.): E
+Código de la ROM: NMTJ

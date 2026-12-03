@@ -1,0 +1,8 @@
+Tetris with gold and silver squares made from pieces, building wonders of the world.
+
+Genre: Puzzle
+Developer: H2O Interactive
+Publisher: Nintendo
+Release: 1999-07-31 (USA)
+ESRB rating (USA): E
+ROM code: NRIE

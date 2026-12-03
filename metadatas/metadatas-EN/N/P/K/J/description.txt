@@ -1,0 +1,6 @@
+Japanese baseball with night games and pro league teams.
+
+Genre: Sports
+Company: Imagineer
+Release: 1996-12 (Japan)
+ROM code: NPKJ
